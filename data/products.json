@@ -1,0 +1,11 @@
+[
+    { "name": "Deftones", "price": 39.99, "image": "./img/coverart/deftones-koi-no-yokan.jpg" },
+    { "name": "Two Door Cinema Club", "price": 39.99, "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg" },
+    { "name": "Beabadoobee", "price": 39.99, "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png" },
+    { "name": "The Marías", "price": 39.99, "image": "./img/coverart/the-marias-submarine.jpg" },
+    { "name": "Malcolm Todd", "price": 39.99, "image": "./img/coverart/malcolm-todd-do-that-again.jpg" },
+    { "name": "Arctic Monkeys", "price": 39.99, "image": "./img/coverart/arctic-monkeys-am.jpg" },
+    { "name": "ivri", "price": 39.99, "image": "./img/coverart/ivri-tower-of-memories.png" },
+    { "name": "Daftpunk", "price": 39.99, "image": "./img/coverart/daftpunk-random-access-memories.jpg" },
+    { "name": "And One", "price": 39.99, "image": "./img/coverart/and-one-ist.jpg" }
+]

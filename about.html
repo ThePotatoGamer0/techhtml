@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <meta name="description" content="About OpenArena">
+        <meta name="author" content="James">
+        <title>About Us - OpenArena</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://unpkg.com/htmx.org@2.0.4"></script>
+        <script src="./js/main.js" defer></script>
+    </head>
+    <body hx-boost="true" hx-target="#main-content" hx-select="#main-content" hx-swap="outerHTML">
+        <header id="site-header" hx-preserve>
+            <div class="container header-inner">
+                <div id="branding">
+                    <h1>
+                        <a href="index.html">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: -6px; margin-right: 8px;" stroke="var(--accent-primary)">
+                                <polygon points="16 2 29 9.5 29 22.5 16 30 3 22.5 3 9.5 16 2"></polygon>
+                                <polyline points="10 22 16 10 22 22"></polyline>
+                                <line x1="12.5" y1="18" x2="19.5" y2="18"></line>
+                            </svg>
+                            OpenArena
+                        </a>
+                    </h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="upcoming.html">Upcoming</a></li>
+                        <li class="current"><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <a href="login.html" class="login-btn" aria-label="Login">
+                        <i class="fa fa-sign-in fa-lg"></i>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main id="main-content">
+            <section id="showcase">
+                <div class="container">
+                    <h1>About Us</h1>
+                    <p>Who we are and why we do what we do.</p>
+                </div>
+            </section>
+
+            <section id="newsletter">
+                <div class="container">
+                    <h1>Our Story</h1>
+                    <p style="clear: both; padding-top: 10px;">
+                        OpenArena is a multi-purpose cultural venue located in Northern Ireland. It hosts theatre, live music, comedy, community festivals and more. It aims to make professional performances accessible to locals and international tourists. First established as a concert hall, OpenArena is now much more.
+                    </p>
+                </div>
+            </section>
+
+            <section id="boxes">
+                <div class="container">
+                    <h2>Our Values</h2>
+                    <div class="box">
+                        <i class="fa fa-users fa-5x"></i>
+                        <h3>Value One</h3>
+                        <p>Short description</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa fa-trophy fa-5x"></i>
+                        <h3>Value Two</h3>
+                        <p>Short description</p>
+                    </div>
+                    <div class="box">
+                        <i class="fa fa-gamepad fa-5x"></i>
+                        <h3>Value Three</h3>
+                        <p>Short description</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer id="site-footer" hx-preserve>
+            <p>OpenArena, Copyright &copy; 2026</p>
+        </footer>
+
+    </body>
+</html>
