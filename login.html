@@ -40,18 +40,23 @@
         </header>
 
         <main id="main-content">
-            <section id="showcase">
-                <div class="container">
-                    <h1>Login</h1>
-                    <p>Short subtitle goes here.</p>
-                </div>
-            </section>
+            <section class="login-section">
+                <div class="login-card">
+                    <h1>Admin Login</h1>
+                    <p class="login-subtitle">Staff access only. Authorised users only.</p>
 
-            
-            <section>
-                <div class="container">
-                    <h2>Section Heading</h2>
-                    <p><a href="admin.html">Click to login.<a></p>
+                    <form name="myform" action="formresponse.html" target="_blank" hx-boost="false">
+                        <div class="login-field">
+                            <input type="text" id="uname" name="uname" placeholder="Username" aria-label="Username">
+                        </div>
+                        <div class="login-field">
+                            <input type="password" id="pword" name="pword" placeholder="Password" aria-label="Password">
+                        </div>
+                        <div class="login-actions">
+                            <a href="#" class="forgot-password" onclick="event.preventDefault(); alert('Contact a system administrator to reset your password.');">Forgot password?</a>
+                        </div>
+                        <button type="submit" class="login-submit-btn">Log in</button>
+                    </form>
                 </div>
             </section>
         </main>

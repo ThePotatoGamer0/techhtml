@@ -1,0 +1,27 @@
+document.addEventListener("submit", async (e) => {
+    const form = e.target;
+    if (!form || form.name !== "myform") return;
+
+    e.preventDefault();
+
+    const uname = form["uname"].value.trim();
+    const pword = form["pword"].value.trim();
+
+    if (uname === "") {
+        await alert("Username must be entered");
+        return;
+    }
+
+    if (pword === "") {
+        await alert("Password must be entered");
+        return;
+    }
+
+    form.submit();
+});
+
+function init_login() {
+    console.log("Login script loaded");
+}
+
+init_login();
