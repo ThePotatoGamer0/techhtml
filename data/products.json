@@ -9,9 +9,201 @@
         "tagline": "Koi No Yokan anniversary tour",
         "album": "Koi No Yokan",
         "albums": [
-            { "title": "Koi No Yokan", "image": "./img/coverart/deftones-koi-no-yokan.jpg" },
-            { "title": "White Pony", "image": "./img/coverart/deftones-white-pony.jpg" },
-            { "title": "Around the Fur", "image": "./img/coverart/deftones-around-the-fur.jpg" }
+            {
+                "title": "Koi No Yokan",
+                "image": "./img/coverart/deftones-koi-no-yokan.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/26/41/1c26413b-1f58-0ee3-5acf-25771dc271d4/mzaf_13404584505450341898.plus.aac.p.m4a",
+                "sampleFallback": "./audio/deftones-koi-no-yokan.wav",
+                "sampleTrack": "Swerve City",
+                "tracks": [
+                    {
+                        "title": "Swerve City",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/26/41/1c26413b-1f58-0ee3-5acf-25771dc271d4/mzaf_13404584505450341898.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Romantic Dreams",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/14/5a/d9145aca-4478-b340-10e0-6fd1da499a34/mzaf_9230007471773466368.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Leathers",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/24/ef/2124efb1-b37a-88e0-7551-63be5c8d49cf/mzaf_4546020692037750577.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Poltergeist",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/e7/e1/5ce7e1a4-5dd8-3009-01bf-f3b3420ef498/mzaf_17422806915134784241.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Entombed",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/ca/41/caca4156-ea16-bcd3-b8e9-9ca3df0f29d0/mzaf_6055114390166879804.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Graphic Nature",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/c6/44/80c644c2-8143-0128-a910-feb10fdaf359/mzaf_8923945237941859880.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Tempest",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/f3/60/10f360ca-fd0e-25d4-8d6a-4de726fd8b7e/mzaf_9091019528886011854.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Gauze",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/d9/59/69d959b4-833e-ad92-0372-a2d0fdb67ded/mzaf_15114005824877205817.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Rosemary",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/03/46/230346fd-ce42-8429-874f-4b8a411dba82/mzaf_3587341931841807202.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Goon Squad",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/13/e7/1113e7c6-a125-6479-831a-5846c6beab25/mzaf_12396701015117879366.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "What Happened to You?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/b6/1e/d4b61ee6-8e99-f372-eb7b-b81e6330e399/mzaf_14389430029099529809.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "White Pony",
+                "image": "./img/coverart/deftones-white-pony.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/04/1d/fe041ddc-0198-dc5d-9f70-ccaf64d3a5b0/mzaf_15851863251279809666.plus.aac.p.m4a",
+                "sampleFallback": "./audio/deftones-white-pony.wav",
+                "sampleTrack": "Back to School (Mini Maggit)",
+                "tracks": [
+                    {
+                        "title": "Back to School (Mini Maggit)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/04/1d/fe041ddc-0198-dc5d-9f70-ccaf64d3a5b0/mzaf_15851863251279809666.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Feiticeira",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/ff/5d/ebff5d26-d070-ee69-99db-f506b2474665/mzaf_9625925230077102215.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Digital Bath",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/ed/0d/a5ed0dd4-6e69-2b37-7e68-99fcfe1c02ec/mzaf_11598198938780634860.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Elite",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/d6/73/a7d673b9-9c2c-9e4f-8f33-cafc743da327/mzaf_1055319146900064208.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Rx Queen",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/76/a7/2276a705-631b-6058-6f07-66c3a9ee3c66/mzaf_10048677275135665313.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Street Carp",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/d3/92/7cd39297-2d29-1079-e066-cc1e16392a56/mzaf_4330358017250352132.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Teenager",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/b8/36/b6b8366a-23e9-4e41-6cba-1bfc41db2a5c/mzaf_3160201232229733043.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Knife Prty",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/9a/bb/d09abb3e-7a13-5fac-dadd-496c1d86db4d/mzaf_7578369635977357162.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Korea",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/25/68/80256808-0622-bbcc-cb09-aaa87a7e84a0/mzaf_14535972341237410416.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Passenger",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/39/f7/5b39f782-56c4-f26e-b799-acfa5ddb6652/mzaf_3769592971512766715.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Change (In the House of Flies)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/a3/cd/86a3cd88-0036-3828-a67b-8174790c0355/mzaf_17335092681325376243.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Pink Maggit",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/f5/dd/4bf5dd4f-e124-fb14-8565-c379bf17b97f/mzaf_1188934942364847368.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Around the Fur",
+                "image": "./img/coverart/deftones-around-the-fur.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/82/e2/7b82e273-7849-4387-2209-f086eef927cd/mzaf_7584156168517905468.plus.aac.p.m4a",
+                "sampleFallback": "./audio/deftones-around-the-fur.wav",
+                "sampleTrack": "My Own Summer (Shove It)",
+                "tracks": [
+                    {
+                        "title": "My Own Summer (Shove It)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/82/e2/7b82e273-7849-4387-2209-f086eef927cd/mzaf_7584156168517905468.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Lhabia",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/8e/22/038e220d-dabd-0cd3-87aa-7f3f95007b65/mzaf_17946967882553302252.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Mascara",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/18/f1/2718f173-238a-2cef-b070-cd74c8852690/mzaf_414785056426442954.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Around the Fur",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/55/eb/c555eb8e-fece-b5fa-4a8e-a4f9cbc2024f/mzaf_6646518692993807366.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Rickets",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/cb/97/7dcb97d6-853e-751f-b927-d65d07e9a231/mzaf_2993856330354781029.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Be Quiet and Drive (Far Away)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/8b/a2/828ba269-81af-dc56-d8a2-fa712a02dd02/mzaf_10134856389145791661.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Lotion",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/29/19/7c291997-6b1e-d746-8255-4573783e5a86/mzaf_13914298240518979354.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Dai the Flu",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/31/2b/b5312b48-5f0f-39ca-6041-a35d1d7e61e5/mzaf_1752126714310706404.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Headup",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/e1/cb/bbe1cb7b-076a-e77f-1b74-5557e1d8747a/mzaf_9644306669325219958.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "MX (Including Hidden Tracks \"Bong Hit\" & \"Damone\")",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/9d/92/259d92b8-8455-2704-ddf3-cce2f90ceedc/mzaf_14660689472291930546.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    }
+                ],
+                "type": "album"
+            }
         ]
     },
     {
@@ -24,9 +216,196 @@
         "tagline": "Tourist History live in full",
         "album": "Tourist History",
         "albums": [
-            { "title": "Tourist History", "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg" },
-            { "title": "Beacon", "image": "./img/coverart/two-door-cinema-club-beacon.jpg" },
-            { "title": "Gameshow", "image": "./img/coverart/two-door-cinema-club-gameshow.jpg" }
+            {
+                "title": "Tourist History",
+                "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/1b/fc/7f1bfc99-99f7-aea0-478e-7780f7a12a19/mzaf_12468326204534529327.plus.aac.p.m4a",
+                "sampleFallback": "./audio/two-door-cinema-club-tourist-history.wav",
+                "sampleTrack": "Cigarettes In The Theatre",
+                "tracks": [
+                    {
+                        "title": "Cigarettes In The Theatre",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/1b/fc/7f1bfc99-99f7-aea0-478e-7780f7a12a19/mzaf_12468326204534529327.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Come Back Home",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/79/5c/25795c71-3a55-0554-00a9-1bb8835ed358/mzaf_6741382387008793902.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Undercover Martyn",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/f8/2c/a0f82ca2-f73d-39a6-9b0b-e9c4c04defcd/mzaf_15327309595628068370.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Do You Want It All?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/b6/eb/a8b6ebbd-ff0c-6f45-75b0-1d8e45c636c7/mzaf_15447414466031015546.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "This Is The Life",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/41/04/6541043f-acc0-a1f7-6bac-a953cd3069f0/mzaf_3945598886108134285.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Something Good Can Work",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/6f/41/936f417f-1ddf-29e6-500a-e67d1004d115/mzaf_15747162133868738339.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "I Can Talk",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/0e/55/640e551e-b8d5-898b-8f80-8bc32371b6e6/mzaf_16542826508858543223.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "What You Know",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ec/3c/ce/ec3cce65-ceaf-9406-adf0-bd5fdc7613f5/mzaf_15785820011577026107.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Eat That Up, Its Good For You",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/4b/2d/104b2d43-2aca-49a1-4de6-d1c76c27db5f/mzaf_1401648600709239715.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "You're Not Stubborn",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/26/16/e7261651-4585-3241-309f-e115173e7209/mzaf_17829248842353409184.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Beacon",
+                "image": "./img/coverart/two-door-cinema-club-beacon.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/42/0c/33420ccd-d106-0ebf-ca55-9ef3bc825397/mzaf_1444954364597449459.plus.aac.p.m4a",
+                "sampleFallback": "./audio/two-door-cinema-club-beacon.wav",
+                "sampleTrack": "Next Year",
+                "tracks": [
+                    {
+                        "title": "Next Year",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/42/0c/33420ccd-d106-0ebf-ca55-9ef3bc825397/mzaf_1444954364597449459.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Handshake",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/ad/8a/3cad8ad4-cad9-a90b-a923-6940bb30aa0c/mzaf_533318697721885186.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Wake Up",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/10/73/e21073fb-9a94-06bd-2f7e-595cda4c1534/mzaf_10876134735808542736.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Sun",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/c4/57/85c4572c-f601-d4d0-a2f7-3a61b18b75dd/mzaf_10937591392755789484.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Someday",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/3c/c0/e83cc0e3-6f9b-6028-a4ab-d3c521f8fde9/mzaf_13254886750982163479.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Sleep Alone",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/36/8b/5b368b32-24eb-ee8e-7860-11590cea7223/mzaf_5169741484027176404.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "The World Is Watching (feat. Valentina Pappalardo)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/fa/a7/26faa7ab-7cc4-b4fb-5151-f3edaabb38f4/mzaf_16639248536593373253.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Settle",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/9b/8f/369b8f77-1521-afe6-d515-9877d7269bc0/mzaf_7418192088292437681.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Spring",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/2d/bc/942dbc83-933f-ff6e-6904-48fd00271a2e/mzaf_13904831992430379591.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Pyramid",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/c2/39/d1c239af-0b35-3509-c1bf-6bee14e86ba0/mzaf_16165304812298196947.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Beacon",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/57/72/76577252-297f-4e92-5e18-ac9207a699f1/mzaf_15653579197307995162.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Remember My Name",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/e1/91/fde191e1-f816-4a5a-7b15-2d59ebcfdef8/mzaf_18095531822297745251.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Gameshow",
+                "image": "./img/coverart/two-door-cinema-club-gameshow.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/d3/74/11d374b3-0562-eedb-02fd-a80f55f59e8e/mzaf_9038049887151291433.plus.aac.p.m4a",
+                "sampleFallback": "./audio/two-door-cinema-club-gameshow.wav",
+                "sampleTrack": "Are We Ready? (Wreck)",
+                "tracks": [
+                    {
+                        "title": "Are We Ready? (Wreck)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/d3/74/11d374b3-0562-eedb-02fd-a80f55f59e8e/mzaf_9038049887151291433.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Bad Decisions",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/38/ab/ff38ab85-3c53-4d26-0aee-f2626786496f/mzaf_4334915991535672707.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Ordinary",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ef/b1/58efb13b-e093-9307-8389-5aecc5989049/mzaf_15652190169474880759.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Gameshow",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/62/5e/16625e40-d58a-e1b9-469e-1c5a6b8c6e66/mzaf_15241436341310223724.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Lavender",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/80/0a/ea800af0-39de-5c62-9fa6-df852c454cf3/mzaf_8651631512764306571.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Fever",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/57/ec/4057ec7d-cc67-1ca3-20c0-48c1ec8a744c/mzaf_18354241791749572066.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Invincible",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/65/c3/0565c3c6-674f-671f-ed3d-41b16c04d8a0/mzaf_1151715615031041133.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Good Morning",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/8c/c1/5f8cc1b1-5397-cbcf-d78b-d17ca230a1e7/mzaf_3666117551212053192.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Surgery",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/c3/16/96c31628-cad6-5066-6ecd-88a71e2255a6/mzaf_8431169732182150136.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Je Viens De La",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/1a/5e/7f1a5ee4-9ca5-0307-7ff9-b10ab88cbe8a/mzaf_11065805749223883042.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    }
+                ],
+                "type": "album"
+            }
         ]
     },
     {
@@ -39,9 +418,236 @@
         "tagline": "This Is How Tomorrow Moves",
         "album": "This Is How Tomorrow Moves",
         "albums": [
-            { "title": "This Is How Tomorrow Moves", "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png" },
-            { "title": "Beatopia", "image": "./img/coverart/beabadoobee-beatopia.jpg" },
-            { "title": "Fake It Flowers", "image": "./img/coverart/beabadoobee-fake-it-flowers.jpg" }
+            {
+                "title": "This Is How Tomorrow Moves",
+                "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/92/43/e5924368-869b-3dd5-215b-6a4768583a51/mzaf_11306289280320643027.plus.aac.p.m4a",
+                "sampleFallback": "./audio/beabadoobee-this-is-how-tommorow-moves.wav",
+                "sampleTrack": "Take A Bite",
+                "tracks": [
+                    {
+                        "title": "Take A Bite",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/92/43/e5924368-869b-3dd5-215b-6a4768583a51/mzaf_11306289280320643027.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "California",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/48/dd/4048dd08-c636-8179-172e-53524da6c1aa/mzaf_4196921736094476133.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "One Time",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/a6/aa/6ea6aaf5-9cfc-1222-b507-57575506296f/mzaf_18273886802624513535.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Real Man",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/e5/50/d9e5509a-d313-db1e-1f5f-4839f15c5063/mzaf_10235297576370030835.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Tie My Shoes",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/4d/7e/934d7ef9-bd52-e91b-a27f-ee112a2b2a0c/mzaf_501782766883442430.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Girl Song",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/6b/00/d76b0079-b877-16fd-691d-e50b02d900f0/mzaf_9693221626727852105.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Coming Home",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/28/f8/0b28f80a-5cb0-f501-67e4-7bf2186e7a66/mzaf_5756777025430841299.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Ever Seen",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/09/9f/e3099fb3-fc30-171f-3e18-ef76c9655bd9/mzaf_14661793826135720537.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "A Cruel Affair",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/0a/38/290a38db-a415-9904-db1d-ad01a3d32e68/mzaf_10454679570484902987.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Post",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/c7/a3/e0c7a30e-9369-68f9-8a19-c8c708e93f67/mzaf_13036321623347904788.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Beaches",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/b9/bc/0bb9bc97-5a24-36ec-2cda-0f296a041f88/mzaf_9510733750576537990.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Everything I Want",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/57/c0/0557c0c2-ed68-5267-7e3c-12a17fd8364d/mzaf_11185521159499762350.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "The Man Who Left Too Soon",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/b7/bc/8cb7bc38-d15b-ff94-8335-844d8124a96b/mzaf_11179097616661304480.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "This Is How It Went",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/6c/8d/026c8d46-141d-b94b-6ed6-2770a2bdb657/mzaf_15255885342240437680.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Beatopia",
+                "image": "./img/coverart/beabadoobee-beatopia.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/b1/d8/bab1d8c0-324b-f8f9-4397-e2298710f3b8/mzaf_9376554292610697244.plus.aac.p.m4a",
+                "sampleFallback": "./audio/beabadoobee-beatopia.wav",
+                "sampleTrack": "Beatopia Cultsong",
+                "tracks": [
+                    {
+                        "title": "Beatopia Cultsong",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/b1/d8/bab1d8c0-324b-f8f9-4397-e2298710f3b8/mzaf_9376554292610697244.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "10:36",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/59/1f/55591fcb-867a-8e4c-976d-081b10d96d79/mzaf_12025630440650283603.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Sunny Day",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/27/24/512724c6-b302-8340-33f7-1fe533768e05/mzaf_15768586301382131929.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "See you Soon",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/1b/06/2c1b06d1-4d4e-7ea3-5ea4-36f72fb1fea7/mzaf_1646612368060030832.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Ripples",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/41/05/a3410520-83a0-70e7-2074-bbba491040e9/mzaf_11352283929976316511.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "The Perfect Pair",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/b1/2e/5cb12e2a-0591-cfe3-58e1-397522db385e/mzaf_17061270472463035816.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Broken Cd",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/82/00/78820023-eb83-5356-d40b-a9dcbe1280f1/mzaf_6076678259137095350.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Talk",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/90/8f/7b908f1c-a8b1-4b96-22ca-a5be2cf98f42/mzaf_4707609357668168579.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Lovesong",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/04/16/a4041669-18bc-ed01-0009-585c6f02867a/mzaf_3378360614874860544.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Pictures of Us",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/0a/10/f50a10f4-97f2-91db-db2f-90847b042756/mzaf_5216034210883400761.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Fairy Song",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/21/92/2f2192c0-dcb0-c43b-4d3b-fc5a900f4faa/mzaf_6130027899029838015.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Don’t Get the Deal",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/70/1d/95701d51-b639-aed5-7047-45c697897860/mzaf_7211400870175853509.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Tinkerbell Is Overrated",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/58/dc/c158dcb5-e07c-b93c-a39a-b6497c1cda6d/mzaf_17326614694419464833.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "You’re Here That’s the Thing",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/f1/9e/c5f19eb4-70b7-c35d-40ba-4fc1826f493f/mzaf_7371511178963055047.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Fake It Flowers",
+                "image": "./img/coverart/beabadoobee-fake-it-flowers.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/1e/e0/fc1ee02e-6be1-1269-d5f2-5a16c0945df6/mzaf_9198625688620349181.plus.aac.p.m4a",
+                "sampleFallback": "./audio/beabadoobee-fake-it-flowers.wav",
+                "sampleTrack": "Care",
+                "tracks": [
+                    {
+                        "title": "Care",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/1e/e0/fc1ee02e-6be1-1269-d5f2-5a16c0945df6/mzaf_9198625688620349181.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Worth It",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/86/f2/b086f2c0-947a-ef26-16dc-1867c64f0b3f/mzaf_6521875657614870370.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Dye It Red",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/9a/98/319a9810-6f18-26b7-df67-daa17e188a99/mzaf_2988096351256730533.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Back To Mars",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/0c/74/d40c74c7-f6a9-363d-2564-0920f987406b/mzaf_2701390052980023915.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Charlie Brown",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/b2/4c/56b24ce9-37de-bcaa-cd8b-1f17e9871f8e/mzaf_9335168048016313650.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Emo Song",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/bf/cc/c1bfccb1-c1ca-13e7-faca-c7a6427b9f10/mzaf_7203477035729302661.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Sorry",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b9/69/ff/b969fff5-d85e-3385-fea6-1fa353d3a982/mzaf_16002606530235144301.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Further Away",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/5d/ac/a35dac6b-cd76-fa40-b2b4-031ffbce9f38/mzaf_11312185222772477511.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Horen Sarrison",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/26/b1/9026b1bf-c1f1-a9d3-4743-935081832a3c/mzaf_643456556213922302.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "How Was Your Day?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/75/0e/8d750ea4-c77e-7754-da95-83cedb0ba27b/mzaf_3872695504185118913.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Together",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/09/da/1409daac-f1a4-68a2-79a9-a52e920dfe90/mzaf_16944313663388683843.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Yoshimi, Forest, Magdalene",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/bd/63/52bd63d0-74f9-7ff0-68eb-c3817602ed71/mzaf_15131813275812529232.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            }
         ]
     },
     {
@@ -54,9 +660,201 @@
         "tagline": "Submarine tour",
         "album": "Submarine",
         "albums": [
-            { "title": "Submarine", "image": "./img/coverart/the-marias-submarine.jpg" },
-            { "title": "Cinema", "image": "./img/coverart/the-marias-cinema.jpg" },
-            { "title": "Superclean Vol. I", "image": "./img/coverart/the-marias-superclean-vol-i.jpg" }
+            {
+                "title": "Submarine",
+                "image": "./img/coverart/the-marias-submarine.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/3c/e8/dc3ce8c9-197a-e789-0822-c28ae6b97616/mzaf_8623925450763811034.plus.aac.p.m4a",
+                "sampleFallback": "./audio/the-marias-submarine.wav",
+                "sampleTrack": "Ride",
+                "tracks": [
+                    {
+                        "title": "Ride",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/3c/e8/dc3ce8c9-197a-e789-0822-c28ae6b97616/mzaf_8623925450763811034.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Hamptons",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/99/95/af9995ff-a227-5b7b-4c34-dac5e0820194/mzaf_68898930282419819.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Echo",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/1f/cc/641fcc8a-dc3f-3592-e4b0-b61700fc5c28/mzaf_17882161234223582412.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Run Your Mouth",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/87/75/4a87756a-532f-41e6-e4b1-195d4221f487/mzaf_8294013882689882796.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Real Life",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/37/08/32370898-f0a4-a317-e495-8823c521665b/mzaf_5795440319561066810.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Blur",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/fd/1d/24fd1d77-e368-8fe4-ff74-c8e0e07b477c/mzaf_7061565494587449627.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Paranoia",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/03/18/de031832-1e42-f4ae-2d8a-131e7a217a16/mzaf_15221259954843346813.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Lejos de Ti",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/19/ce/d819ce54-fdd4-3d4c-c1be-ceb476f258d1/mzaf_15502293888795024142.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Love You Anyway",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/65/09/6365090f-1081-1170-1602-b53614e1c0cc/mzaf_568329332892251053.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Ay No Puedo",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/ab/49/37ab498a-2c37-564e-1032-d3ec1d35a7cb/mzaf_9133732555991365141.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "No One Noticed",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/59/68/465968ed-5c6d-0f97-167d-6f53b74793fc/mzaf_12576584058255046082.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Vicious Sensitive Robot",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/fb/e5/21fbe523-1157-cf8a-b371-587538763cfe/mzaf_11057490132562283619.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "If Only",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/27/84/632784fb-57cf-6148-af50-d21bf1b98dce/mzaf_15924940765342097860.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "Sienna",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/b3/c3/94b3c3c1-4eba-4239-fa31-3d8bbea65b28/mzaf_5004823772581160721.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Cinema",
+                "image": "./img/coverart/the-marias-cinema.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4b/d3/d34bd39b-24f0-bd98-57b0-d2607133af8a/mzaf_14433726892724737655.plus.aac.p.m4a",
+                "sampleFallback": "./audio/the-marias-cinema.wav",
+                "sampleTrack": "Just a Feeling",
+                "tracks": [
+                    {
+                        "title": "Just a Feeling",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/4b/d3/d34bd39b-24f0-bd98-57b0-d2607133af8a/mzaf_14433726892724737655.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Calling U Back",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/05/a4/4d05a4e9-06cb-9bbe-9148-c3386e171507/mzaf_16881111598436082996.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Hush",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/ba/79/51ba79aa-e4b7-78b9-78c3-e6839cb8ea38/mzaf_8138679603068048790.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "All I Really Want Is You",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/1d/a9/161da906-4867-6ba4-f2a8-76efa018e4bf/mzaf_5090444693866276880.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Hable con Ella",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/71/c2/a171c235-6272-2576-cc29-fe08bcca2cfb/mzaf_14439852620502184919.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Little by Little",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/ef/d3/5befd3c3-6773-df8e-aaf6-308b810693fc/mzaf_8433981710013069415.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Heavy",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/ad/89/61ad892b-2d80-2652-02bd-e0e4a9180998/mzaf_4328386032369668096.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Un Millón",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/8b/a5/158ba57e-e81b-b411-79c7-fc4d308a7c08/mzaf_3631783273226479807.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Spin Me Around",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/5d/85/505d8523-db30-dea2-bb13-8875b438e9a0/mzaf_13461372644884836342.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "The Mice Inside This Room",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/59/dc/e559dcec-4f90-42c1-470d-e8c092ca92d7/mzaf_14409376707998674327.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "To Say Hello",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/0e/84/1e0e84a1-e098-6b17-f3d0-3632a95870c7/mzaf_13266071499836439292.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Fog as a Bullet",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/4f/3e/174f3e58-d8ce-3948-6c8f-51f41036073f/mzaf_4766465092305604436.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Talk to Her",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/85/20/3a852078-7faf-9ce9-79d4-372279c3050b/mzaf_1851864403248727292.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Superclean Vol. I",
+                "image": "./img/coverart/the-marias-superclean-vol-i.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/36/97/ef369746-600f-2763-0954-cf19ffa32dc2/mzaf_6224357426724104973.plus.aac.p.m4a",
+                "sampleFallback": "./audio/the-marias-superclean-vol-i.wav",
+                "sampleTrack": "I Don't Know You",
+                "tracks": [
+                    {
+                        "title": "I Don't Know You",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/36/97/ef369746-600f-2763-0954-cf19ffa32dc2/mzaf_6224357426724104973.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Basta Ya",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/16/06/3f1606b8-fcf1-f6ed-da76-8c9bc54cef7c/mzaf_16808250877055741431.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "I Like It",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/6b/d3/c46bd32d-c92b-98ea-68e6-51cc9ac325fb/mzaf_15247710026788972784.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Only in My Dreams",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/38/b8/9d38b829-6387-286e-eb2d-48ee02220003/mzaf_5917871822248183402.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Superclean",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/3d/e8/363de846-72c7-7ccd-d66c-e182f8fb3aa2/mzaf_186805044828407050.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Déjate Llevar",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/38/67/a4386788-4b0a-d0ff-8607-cc1350d733eb/mzaf_4560151182423015533.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    }
+                ],
+                "type": "album"
+            }
         ]
     },
     {
@@ -69,45 +867,1114 @@
         "tagline": "Do That Again tour",
         "album": "Do That Again",
         "albums": [
-            { "title": "Do That Again", "image": "./img/coverart/malcolm-todd-do-that-again.jpg" },
-            { "title": "Sweet Boy", "image": "./img/coverart/malcolm-todd-sweet-boy.jpg" },
-            { "title": "Malcolm Todd", "image": "./img/coverart/malcolm-todd-malcolm-todd.jpg" }
+            {
+                "title": "Do That Again",
+                "image": "./img/coverart/malcolm-todd-do-that-again.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/c4/3b/bcc43bf6-df29-2198-ce1f-2d83903593b1/mzaf_16593224696891200112.plus.aac.p.m4a",
+                "sampleFallback": "./audio/malcolm-todd-do-that-again.wav",
+                "sampleTrack": "Jean Skirt",
+                "tracks": [
+                    {
+                        "title": "Jean Skirt",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/c4/3b/bcc43bf6-df29-2198-ce1f-2d83903593b1/mzaf_16593224696891200112.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Obsessica",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/84/61/d88461bd-65c6-271a-b229-9f14ea45b34b/mzaf_7008850995360284244.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Free.99",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/23/b9/4623b96d-6f46-08bb-671c-e5537c2c188b/mzaf_11481604581802887294.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Breathe",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/5d/85/e35d85ae-23f7-1f1c-2bee-0a9c920b956d/mzaf_13670475438047709273.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "I Saw Your Face",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/b4/1e/dab41e17-3864-b394-146f-f3510dfbad78/mzaf_4575930033404399807.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Difficult Love",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/5f/30/b15f307c-8f6f-c7ff-fec0-1bb2f5d03f11/mzaf_15739271493456121633.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Malcolm In The Middle",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/56/6c/cb566c5c-3555-aefe-6903-0214cd8469fd/mzaf_14054952326113491751.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Ain't That The Truth",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/89/b0/9089b05d-e909-9a36-3760-15e8026695f4/mzaf_1483242126225100314.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Gun To My Head",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/51/a0/b351a03f-cf3b-5089-4f59-4c3abbd62b55/mzaf_1922336767873625693.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "X's & O's",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/cd/87/88cd8761-11a6-96b9-d9d2-1f0cf109decf/mzaf_14775746539653863046.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Lonely Song",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/38/1a/ee381a3a-e1ba-9e2e-969d-3d9b6b43b734/mzaf_5334568527601714556.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Good Bye",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/04/e7/8404e72b-e63c-9471-46ef-8f584b949715/mzaf_4251330996364966436.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Do That Again",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/68/54/e76854a3-6f6c-fc34-4ef9-7b4f35a55729/mzaf_8134140012897879479.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Sweet Boy",
+                "image": "./img/coverart/malcolm-todd-sweet-boy.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/97/06/d4970622-b87b-9af3-b375-21af92396852/mzaf_1443470814230920096.plus.aac.p.m4a",
+                "sampleFallback": "./audio/malcolm-todd-sweet-boy.wav",
+                "sampleTrack": "Earrings",
+                "tracks": [
+                    {
+                        "title": "Earrings",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/97/06/d4970622-b87b-9af3-b375-21af92396852/mzaf_1443470814230920096.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Roommates",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/28/93/832893ec-2977-b98e-3f39-5ba163df3508/mzaf_2525217399935561635.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "On My Shoulder",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/29/eb/f529eb56-fc10-db7e-e728-b3e871187970/mzaf_14414369083682483562.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Thailand",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/cc/33/d4cc3345-7e0c-2d88-6496-f2b69314135a/mzaf_17754620753589184048.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Ladygirl",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/f7/aa/40f7aa69-97bc-7583-7949-d0f6fd8e758c/mzaf_8085963573961326368.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Sweet Boy",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/82/2e/d0822e13-ca65-5354-fdc3-752f9e436d24/mzaf_13310718639918742988.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Rodrick Rules",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/e9/24/b8e9240a-24a4-9d54-3dbd-163ed7a8ecd6/mzaf_15890794507670821072.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "4Me 4Me",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/8e/06/718e0624-12d0-da02-8c49-0a79b2105731/mzaf_9346290874676462860.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Art House",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/e0/1a/08e01a3c-78cc-38fa-9678-3227d0c3d06b/mzaf_7697827166757506350.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Sore Throat",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d5/cb/ef/d5cbeff4-cc3e-1f53-546f-35ae19a576b6/mzaf_11863149233060453201.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Rockstar Boyfriend",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/a9/cc/f4a9cc73-6a6e-cc26-9282-dfeb5ff62caa/mzaf_8032587764368209214.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "New Friends",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/03/f0/4603f03c-be8f-a9e5-fa10-b67f1a7d5c6f/mzaf_8354049498743202879.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Accutane",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/67/6e/9d676ef8-b75a-0bf6-5479-86db615d717c/mzaf_10738826687196025381.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "Hot in NY",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/4c/eb/734ceb01-00b7-4d45-c3be-b6f9c61d46ec/mzaf_16389887035477910957.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    },
+                    {
+                        "title": "Pillow",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/35/a1/ba35a123-6124-2d9d-6a7f-3476854b08c1/mzaf_6808282185724063646.plus.aac.p.m4a",
+                        "trackNumber": 15
+                    },
+                    {
+                        "title": "Mr. Incorrect",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/5d/f7/8f5df74c-0146-4545-7562-385c57e2105d/mzaf_16083327782730378174.plus.aac.p.m4a",
+                        "trackNumber": 16
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Malcolm Todd",
+                "image": "./img/coverart/malcolm-todd-malcolm-todd.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8d/41/0d8d414b-f9b0-ed00-b1e8-f5bb03c26e4b/mzaf_11251039806588515953.plus.aac.p.m4a",
+                "sampleFallback": "./audio/malcolm-todd-malcolm-todd.wav",
+                "sampleTrack": "Harry Styles",
+                "tracks": [
+                    {
+                        "title": "Harry Styles",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/8d/41/0d8d414b-f9b0-ed00-b1e8-f5bb03c26e4b/mzaf_11251039806588515953.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Make Me a Better Man",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/92/bf/4592bf7d-81c1-4494-2c73-381e62540e1d/mzaf_5034169599730658461.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Who's the Fool",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/eb/75/f3eb752b-db3a-0e35-21ea-5d72bf0fbd1b/mzaf_8361127797829636010.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Chest Pain (I Love)",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/9a/7c/6d9a7cb6-010c-350d-e88f-512c36664aad/mzaf_13955981136738965793.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Doll",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/fd/3d/67fd3d3c-11f4-0c39-899c-be13fe45efa3/mzaf_6543333934603576519.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Bleed",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/2c/95/392c95e9-cfdf-a8cf-1a5e-34130e9bfe59/mzaf_12543840666542474928.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Good Job Malcolm",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/c6/fe/7cc6fe28-1e09-eeca-b408-0004674c9d5c/mzaf_578928541440722380.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Lying",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/f6/21/28f6219a-0ea8-aa1d-0ad1-91efbb1a5915/mzaf_10023665523395698101.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Walk to Class",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/5c/a7/745ca7c8-8241-9322-46b2-50e04710456c/mzaf_17406350031967820964.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Florence",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/cf/18/2dcf18c4-6b42-8de8-9ab2-ee4fe361fa07/mzaf_1180048769400581859.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Concrete",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/1c/50/8d1c5002-51d9-baf0-2e1f-18c38cbf2179/mzaf_11014091170734085587.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "I Do",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/b3/9d/9cb39d05-6eff-411a-1386-a1e515a3cab7/mzaf_14287283080061922152.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Cheer Me On",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/ee/1f/7bee1f1d-187f-5b5c-9399-bf70af66ed9b/mzaf_4642963916653496621.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "I'll Come Back For You",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/d8/a0/c4d8a088-4446-232d-9f8d-b6673110d32c/mzaf_12092640146001458281.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    }
+                ],
+                "type": "album"
+            }
         ]
     },
     {
         "name": "Arctic Monkeys",
         "price": 39.99,
         "image": "./img/coverart/arctic-monkeys-am.jpg",
+        "banner": "./img/arctic-monkeys.jpg",
         "date": "16 MAY 2026",
         "venue": "OpenArena, Belfast",
         "tagline": "AM live at OpenArena",
-        "album": "AM"
+        "album": "AM",
+        "albums": [
+            {
+                "title": "AM",
+                "image": "./img/coverart/arctic-monkeys-am.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a",
+                "sampleFallback": "./audio/arctic-monkeys-am.wav",
+                "sampleTrack": "Do I Wanna Know?",
+                "tracks": [
+                    {
+                        "title": "Do I Wanna Know?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "R U Mine?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/80/9f/6f809f2b-b960-90c1-f618-4e1d1fec11fa/mzaf_3957424487272184184.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "One for the Road",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/18/f7/a018f738-6882-74ab-d985-65190d39fe7b/mzaf_14184526855571769887.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Arabella",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/2c/64/f42c647f-a3b8-424f-e599-9160ac4231f8/mzaf_6009683166111527253.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "I Want It All",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ff/b5/85/ffb585dd-6914-f89d-d846-37dbd86739da/mzaf_4640195351415956621.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "No. 1 Party Anthem",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/32/b4/ea32b4ce-8211-8e63-024e-cf18c42e2eda/mzaf_15252909301723072031.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Mad Sounds",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/80/08/16800801-a4e9-88a7-b47e-fbda4f32c019/mzaf_17180884112572112895.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Fireside",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/39/4a/48394aaf-216c-a760-b5fd-31a5a56a7975/mzaf_6127933094081028655.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Why'd You Only Call Me When You're High?",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/0a/62/820a62a1-a210-6c6d-6a3f-ec39294b32a4/mzaf_12218643389409810677.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Snap Out of It",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/f7/57/8bf757a5-26c6-a66e-fdfe-7ca271e09646/mzaf_2399808092218944871.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Knee Socks",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/85/51/e0855198-d284-738d-98f1-3699ab97c0a7/mzaf_8363209069003571680.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "I Wanna Be Yours",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/0c/df/8b0cdfe6-f619-1ab0-366a-73be84c04dec/mzaf_14055369509528206797.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Favourite Worst Nightmare",
+                "image": "./img/coverart/arctic-monkeys-favourite-worst-nightmare.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/34/10/b3341094-fc94-a870-3714-6d28a2954efa/mzaf_3427319198779915187.plus.aac.p.m4a",
+                "sampleFallback": "./audio/arctic-monkeys-favourite-worst-nightmare.wav",
+                "sampleTrack": "Brianstorm",
+                "tracks": [
+                    {
+                        "title": "Brianstorm",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/34/10/b3341094-fc94-a870-3714-6d28a2954efa/mzaf_3427319198779915187.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Teddy Picker",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/c9/70/4dc970c4-5402-1a1f-7e35-c38cef4dccd9/mzaf_591255343540582664.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "D Is for Dangerous",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/f1/04/47f104a6-0cbb-df2e-45b7-6c2066bce41c/mzaf_11939032538424728534.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Balaclava",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/68/25/1f6825be-59fa-68ea-d8e1-f98404616593/mzaf_4091428048107138419.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Fluorescent Adolescent",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/e2/02/efe20241-8d1a-26ce-0029-bb0af6968996/mzaf_9413339164511211751.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Only Ones Who Know",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/28/10/462810ed-ed14-f92b-bd44-1b6b47a0899b/mzaf_12259701527310075995.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Do Me a Favour",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/8e/d1/4d8ed1af-6fb7-9c9b-3ecb-15312cb98798/mzaf_2605663596577989669.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "This House Is a Circus",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/46/90/2b4690df-ff7e-7e00-9bcb-65ae9c066da4/mzaf_12596537160000821593.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "If You Were There, Beware",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/f3/d8/98f3d8d2-9d15-cccc-18d9-6990f35d8991/mzaf_13218920685783367513.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "The Bad Thing",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/94/ed/d4/94edd465-cd98-ea1a-1810-da4203a7a155/mzaf_16653866867558278915.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Old Yellow Bricks",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/93/79/53937992-0c6d-333d-ee2d-4f3b87e4e358/mzaf_10013752894302076515.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "505",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/0d/ab/d10dabc8-cceb-e718-401f-01516b009460/mzaf_13845311225859403599.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Whatever People Say I Am, That's What I'm Not",
+                "image": "./img/coverart/arctic-monkeys-whatever-people-say-i-am.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/51/30/375130d3-f5a1-3f57-a8de-d37645b3738d/mzaf_15414201675888626050.plus.aac.p.m4a",
+                "sampleFallback": "./audio/arctic-monkeys-whatever-people-say-i-am.wav",
+                "sampleTrack": "The View from the Afternoon",
+                "tracks": [
+                    {
+                        "title": "The View from the Afternoon",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/51/30/375130d3-f5a1-3f57-a8de-d37645b3738d/mzaf_15414201675888626050.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "I Bet You Look Good on the Dancefloor",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/1e/04/fe1e0418-bb71-7d68-d54b-1cb7a65eb89b/mzaf_17247549451194532748.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Fake Tales of San Francisco",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/ed/72/6eed72b3-c665-061f-a1af-346ad66c5dc1/mzaf_12929384886507228267.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Dancing Shoes",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/20/83/032083b5-759f-5130-99f5-e59943e1b409/mzaf_953473463008085982.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "You Probably Couldn't See for the Lights but You Were Staring Straight At Me",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/23/bf/5a23bf18-d4d6-e689-c256-d449c25b2240/mzaf_17616096953447374853.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Still Take You Home",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/e4/4e/39e44e92-e0f4-16d5-d66a-a4a375fcce62/mzaf_5772704593352540951.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Riot Van",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/8e/af/128eafe3-b4b7-cf3b-47f4-eacc75eb2d24/mzaf_2385662973790996567.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Red Light Indicates Doors Are Secured",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/6b/4a/ae6b4a65-c805-c1df-7723-96723c2c7f67/mzaf_7085299864297262852.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Mardy Bum",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ca/2b/8eca2b46-f92d-0d30-9958-655aa7cc06a1/mzaf_13574770153578890892.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Perhaps Vampires Is a Bit Strong But…",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/94/07/af9407d9-23db-0b8c-b9bf-577f39992914/mzaf_12890905776593940803.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "When the Sun Goes Down",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/c9/96/0fc9961b-1c4e-e9f7-29e7-32abc8856954/mzaf_14940696154656730222.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "From the Ritz to the Rubble",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/27/33/9e2733ef-92ca-2882-2be4-03c9579be726/mzaf_15562405647811962979.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "A Certain Romance",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/80/9c/98809cdd-cb5f-c3fa-2715-e8baf65a1368/mzaf_12893642950965291954.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    }
+                ],
+                "type": "album"
+            }
+        ]
     },
     {
         "name": "ivri",
         "price": 39.99,
         "image": "./img/coverart/ivri-tower-of-memories.png",
+        "banner": "./img/ivri.jpg",
         "date": "29 MAY 2026",
         "venue": "OpenArena, Belfast",
         "tagline": "Tower of Memories",
-        "album": "Tower of Memories"
+        "album": "Tower of Memories",
+        "albums": [
+            {
+                "title": "Tower of Memories",
+                "image": "./img/coverart/ivri-tower-of-memories.png",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/00/ff/ae00ffdd-bc6f-6d17-69e7-4d1db6003916/mzaf_8329894336816045997.plus.aac.p.m4a",
+                "sampleFallback": "./audio/ivri-tower-of-memories.wav",
+                "sampleTrack": "tower of memories",
+                "tracks": [
+                    {
+                        "title": "tower of memories",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/00/ff/ae00ffdd-bc6f-6d17-69e7-4d1db6003916/mzaf_8329894336816045997.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    }
+                ],
+                "type": "single"
+            },
+            {
+                "title": "The Theory of You",
+                "image": "./img/coverart/ivri-the-theory-of-you.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a9/5f/afa95f7d-f38d-831f-61eb-f8741c40c327/mzaf_15180621361946955626.plus.aac.p.m4a",
+                "sampleFallback": "./audio/ivri-the-theory-of-you.wav",
+                "sampleTrack": "erosion",
+                "tracks": [
+                    {
+                        "title": "erosion",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a9/5f/afa95f7d-f38d-831f-61eb-f8741c40c327/mzaf_15180621361946955626.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "hole in the moon",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/a1/c8/7ba1c8b2-c6b4-7a5a-81f9-d39fcb22297a/mzaf_1697025975468608811.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "tower of memories",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/2c/ef/bd2cef9e-d906-3852-f121-140904478a6c/mzaf_8134154811566660785.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "nightosphere",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/2d/e6/c62de6d6-4b1d-e4b7-1b1a-82981362457a/mzaf_15645254198572537151.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "pg. 7",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/25/38/df2538a9-8045-1b80-509a-9e5e5a847bc1/mzaf_8840884692832234743.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "slip & let go",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/47/4a/2e474af4-1fe0-1130-bc56-b0ee093ec56d/mzaf_8182196399744526789.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "FUZZY",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/05/84/640584eb-98c9-28a9-194b-93f1ce62c2af/mzaf_8554017537289708861.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "DMT",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/92/08/7c9208ab-2cb1-2455-175d-8fb27b7a5dee/mzaf_5035560578932407085.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "evil lair",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/2c/bf/d02cbfbf-f51a-c8b0-9046-37165f0eeb9d/mzaf_16192447988846325349.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "pg. 2",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/c9/85/f2c98595-588c-aae8-6ee1-dc04c8290b4d/mzaf_11903823534361212595.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "MR. BRAIN GOBBLER",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/2c/d0/812cd043-311d-257c-ef73-b98ab47b2c22/mzaf_16374955310330413628.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "The Star Factory",
+                "image": "./img/coverart/ivri-the-star-factory.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/a1/ef/67a1ef51-99fb-7d19-8e8b-793e72b47179/mzaf_239204482729789402.plus.aac.p.m4a",
+                "sampleFallback": "./audio/ivri-the-star-factory.wav",
+                "sampleTrack": "limbo",
+                "tracks": [
+                    {
+                        "title": "limbo",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/a1/ef/67a1ef51-99fb-7d19-8e8b-793e72b47179/mzaf_239204482729789402.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "brainrot",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/6c/a6/876ca619-9ed0-5b6f-05fe-e94bbde5fdee/mzaf_1188546879484593264.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "inversion",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/81/41/0a81418f-d63b-0e21-c6bc-af19b5bfab85/mzaf_11454957848566489261.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "dragonfly",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/e7/3b/8ee73be9-cb60-8492-c602-9a2630396a71/mzaf_5217142523636336593.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "face of the earth",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/2d/64/952d6403-068d-e528-558f-6ce006893769/mzaf_4730283396473384295.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "EVERYTHING",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/0c/c9/430cc914-57fb-5f5e-6c47-ffbf2b94ffed/mzaf_3857348836834547131.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "owls eye",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/c3/12/35c312fc-cf47-e9c9-0bcd-6daa145f353a/mzaf_12660608705833470182.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "depths of the Earth",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/83/ad/8f83ad88-6493-7b2c-eef5-3fb120a3e4e7/mzaf_3271064911931845398.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    }
+                ],
+                "type": "album"
+            }
+        ]
     },
     {
         "name": "Daftpunk",
         "price": 39.99,
         "image": "./img/coverart/daftpunk-random-access-memories.jpg",
+        "banner": "./img/daftpunk.jpg",
         "date": "06 JUN 2026",
         "venue": "OpenArena, Belfast",
         "tagline": "Random Access Memories",
-        "album": "Random Access Memories"
+        "album": "Random Access Memories",
+        "albums": [
+            {
+                "title": "Random Access Memories",
+                "image": "./img/coverart/daftpunk-random-access-memories.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/20/87/f12087fe-44df-d6fa-9fc6-5cd87d56cfef/mzaf_17737854447914578103.plus.aac.p.m4a",
+                "sampleFallback": "./audio/daftpunk-random-access-memories.wav",
+                "sampleTrack": "Give Life Back to Music",
+                "tracks": [
+                    {
+                        "title": "Give Life Back to Music",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/20/87/f12087fe-44df-d6fa-9fc6-5cd87d56cfef/mzaf_17737854447914578103.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "The Game of Love",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/68/74/696874eb-0abc-b92b-56a2-c78c4a7113aa/mzaf_17278107372138790000.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Giorgio by Moroder",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/06/62/df066260-84b2-afd6-8ac2-42ce1db00900/mzaf_7704112998481229652.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Within",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/78/88/fa7888a1-34dd-b775-f49e-f74c092da621/mzaf_8383593994878622113.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Instant Crush",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/1e/c2/dc1ec21b-96a0-470c-ee89-2b09346fa847/mzaf_7827098614541126525.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Lose Yourself to Dance",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/77/0c/3b770ccc-3d91-5ed4-7b6c-44ff48393fdd/mzaf_1731026751738920688.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Touch",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/78/fa/4478fa21-d200-f145-bafd-cf0691457450/mzaf_1310753099376776142.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Get Lucky",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/a5/85/57a585aa-f1bc-7619-881b-f8a04a5541d5/mzaf_6906185026678279401.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Beyond",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/e4/7d/88e47d2d-501f-648f-f9ad-bb0ace6acb97/mzaf_13983793705772739593.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Motherboard",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/8f/23/188f23d9-6359-4fc3-64ac-c40e46bd7aa1/mzaf_4556869175161348282.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Fragments of Time",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/2a/d0/422ad0eb-bb99-6ebd-e6bf-6045f89d89a4/mzaf_13969108765622694970.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Doin' it Right",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/63/5a/c0635a54-12e9-ea08-7a4d-3b8cc8ce4056/mzaf_7757912861192311635.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Contact",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/cf/81/76cf819a-4621-641f-8aa2-06fb835ccf2c/mzaf_12341795345768680877.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Discovery",
+                "image": "./img/coverart/daftpunk-discovery.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a",
+                "sampleFallback": "./audio/daftpunk-discovery.wav",
+                "sampleTrack": "One More Time",
+                "tracks": [
+                    {
+                        "title": "One More Time",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/93/d8/5d93d83f-ad1e-da4d-1d79-9937bdff24ec/mzaf_14396932211949300852.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Aerodynamic",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/ab/8f/0eab8f87-87db-9501-110a-ad681b23ca0f/mzaf_16233060439128880755.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Digital Love",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/43/5b/df435bbf-129a-ec94-cebb-8c83e3a261e2/mzaf_13417326183095861767.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Harder Better Faster Stronger",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/a4/4e/8da44e8f-9705-6182-686c-332714c54671/mzaf_17406318046701183138.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Crescendolls",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/23/e9/e523e9ba-033e-b879-da3d-461d9b8b78bc/mzaf_8375481395149044603.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Nightvision",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/00/b2/8d00b2e1-0672-03f0-df9f-cc011626fe06/mzaf_18422326861735268875.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Superheroes",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/88/90/ae88903e-3f28-527f-1df2-f80a20b9adff/mzaf_9476856611102807301.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "High Life",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/60/bc/2060bcff-569f-9f03-b5ab-d000d235896f/mzaf_152906689635921771.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Something About Us",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/6e/07/e56e0775-d44c-fc79-a8d8-78b46a825738/mzaf_9538225478116277548.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Voyager",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/d3/cf/60d3cf87-d9ac-03e5-a057-032b94cfd59e/mzaf_11149912225012968836.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Veridis Quo",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/cc/c4/e0ccc4af-ad90-59fe-9a7c-9c32d1a3c380/mzaf_2643765405421046671.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Short Circuit",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/a1/84/85a18405-2694-c9e2-c4eb-aa696b33d170/mzaf_11653878276245735503.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Face to Face",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/7e/7e/ab7e7e17-1803-4bb9-ff55-e3e8409925ca/mzaf_13376909038790853248.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "Too Long",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/b5/06/cbb506be-6759-9384-04a5-51fd5295cd9c/mzaf_13436507164328567604.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Homework",
+                "image": "./img/coverart/daftpunk-homework.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/be/20/ecbe207f-cc0c-0715-55fd-5e0ee29deed9/mzaf_8073139112641061698.plus.aac.p.m4a",
+                "sampleFallback": "./audio/daftpunk-homework.wav",
+                "sampleTrack": "Daftendirekt",
+                "tracks": [
+                    {
+                        "title": "Daftendirekt",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/be/20/ecbe207f-cc0c-0715-55fd-5e0ee29deed9/mzaf_8073139112641061698.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Wdpk 837 FM",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ab/90/09ab9080-2611-7a8d-f4df-7330194eb477/mzaf_6424696756819211920.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Revolution 909",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/b2/9d/99b29d37-6b3b-f507-f0c7-3fb6978ed1dd/mzaf_14301843414994831175.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Da Funk",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/d9/45/82d945b4-1e26-2503-4403-e4015a99cfb0/mzaf_8506809452563735656.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Phoenix",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b4/e3/66/b4e36640-973a-c26d-92cd-f30a882457ad/mzaf_1071328941207635557.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Fresh",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/23/3f/d6233fd3-5eb8-ca6a-090d-4ee17a25b303/mzaf_5495996243267245766.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Around the World",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/a5/d7/4ca5d77c-d5d9-efeb-9838-600f5b60bde8/mzaf_7271503176898847087.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Rollin' & Scratchin'",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/9c/a6/509ca6df-90d7-a827-71a3-c4725eba2338/mzaf_7620173959187682948.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Teachers",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/10/04/ee1004e2-d920-26cb-2710-a29a738f1ede/mzaf_763829033534916148.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "High Fidelity",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/46/a6/ed46a6ba-6d6c-c8c9-c1f9-063b2d3fa217/mzaf_13227089155781187289.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Rock'n Roll",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/22/6f/97226fb7-d91b-c71f-7dcf-3da5dc956520/mzaf_18309575482540366952.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Oh Yeah",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/84/cb/5284cb3e-079e-cd34-652f-9075fe685d86/mzaf_15876133850632193428.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Burnin'",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/5a/53/ac5a5319-2b04-9957-26fc-cf4c9da67859/mzaf_16930110567734099878.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "Indo Silver Club",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/57/e5/a657e52d-d0eb-fb3a-9b44-75d1c262655a/mzaf_14397859806135777811.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    },
+                    {
+                        "title": "Alive",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/f8/2e/15f82e34-92dd-a26b-7e86-8a407f8349e0/mzaf_2232393654175016252.plus.aac.p.m4a",
+                        "trackNumber": 15
+                    },
+                    {
+                        "title": "Funk Ad",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/52/98/ae52980f-8d78-c7e4-5e96-38a77a8f1b7a/mzaf_428163975211303180.plus.aac.p.m4a",
+                        "trackNumber": 16
+                    }
+                ],
+                "type": "album"
+            }
+        ]
     },
     {
         "name": "And One",
         "price": 39.99,
         "image": "./img/coverart/and-one-ist.jpg",
+        "banner": "./img/and-one.jpg",
         "date": "20 JUN 2026",
         "venue": "OpenArena, Belfast",
         "tagline": "IST anniversary show",
-        "album": "IST"
+        "album": "IST",
+        "albums": [
+            {
+                "title": "IST",
+                "image": "./img/coverart/and-one-ist.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/32/12/5b321207-3224-3e0a-b7d4-7960f67c4f1f/mzaf_10420301795858974819.plus.aac.p.m4a",
+                "sampleFallback": "./audio/and-one-ist.wav",
+                "sampleTrack": "Ego",
+                "tracks": [
+                    {
+                        "title": "Ego",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/32/12/5b321207-3224-3e0a-b7d4-7960f67c4f1f/mzaf_10420301795858974819.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Murder Murder",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/1f/02/b51f020f-c85b-6f24-f5d5-df197eab4ade/mzaf_9420232304807253178.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Driving with My Darling",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/9d/34/919d3463-c89d-8bf2-4ee3-a1439f5431cf/mzaf_2696505683171563011.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "The Only Guest",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/5a/2c/8a5a2cbe-f765-39c1-1567-a9b274353fab/mzaf_9591169106417020498.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Dein Duft",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/08/f9/e308f957-b64c-1623-7e35-0c88e4fc84b2/mzaf_1459583444851666189.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "It Happened Last Night",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/34/7e/ee347e0c-5604-b6b6-1932-681c10859412/mzaf_10938316784238229737.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "When the Feet Hurt",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/46/2c/bf462c96-5790-7031-c8e4-656e6c5b42ee/mzaf_4214754433242700890.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "The Secret",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/f4/34/c7f43402-c59b-568b-87fe-16f74beefd32/mzaf_15371151841588120915.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Für",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/52/fc/3c52fc49-6c72-bee6-b519-4db3b37da3e2/mzaf_16070115692229060639.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Second Day",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/52/e0/1f52e010-b0a3-e6e3-598a-282c8753222c/mzaf_7642655243342761890.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "Body Nerv",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/ad/98/50ad98e8-c6a6-dd93-cd6d-04daeb715da6/mzaf_1706958290972277071.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Take Some More",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/86/d8/8386d8cd-6c99-6048-ad8e-f17b205377be/mzaf_15805154211908692362.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    },
+                    {
+                        "title": "Deutschmaschine",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/4e/81/1d4e813f-4de6-8b5b-d10e-898760c4c740/mzaf_17635305172205328542.plus.aac.p.m4a",
+                        "trackNumber": 13
+                    },
+                    {
+                        "title": "Heart of Stone",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/f4/7b/5ef47b99-11ac-9673-0b0d-e60df6e7c412/mzaf_4644744935287653304.plus.aac.p.m4a",
+                        "trackNumber": 14
+                    },
+                    {
+                        "title": "Ghama Voodoo",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/28/56/cb285686-9861-5526-2bc5-9935ba969da1/mzaf_725772450996193997.plus.aac.p.m4a",
+                        "trackNumber": 15
+                    }
+                ],
+                "type": "album"
+            },
+            {
+                "title": "Bodypop",
+                "image": "./img/coverart/and-one-bodypop.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/e0/40/02e040d1-4c95-b68b-3e97-0e6fc570ac9b/mzaf_13598094513047001390.plus.aac.p.m4a",
+                "tracks": [
+                    {
+                        "title": "Mein Anfang",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/e0/40/02e040d1-4c95-b68b-3e97-0e6fc570ac9b/mzaf_13598094513047001390.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Military Fashion Show",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/fa/5b/04fa5b88-5cf0-0e95-52ca-f4cd91c60625/mzaf_1836345805635029773.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Enjoy the Unknown",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/0f/59/1c0f5980-cc73-f943-8d73-2430fbf08475/mzaf_4836706546521927060.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "So Klingt Liebe",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/a3/e9/04a3e97a-737d-af35-ad39-24722a0e18ab/mzaf_4867036468343221567.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "The Sound of Believer",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/6e/4b/7d6e4bc4-daef-1df6-4467-b1380b7ce4d7/mzaf_11454759754845809240.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Body Company",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/b8/0c/efb80c7b-b5ff-485a-0dff-210cb8f7f500/mzaf_17614684591522444884.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "Traumfrau",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/66/e5/3066e523-3898-f8fb-bc8e-46200410bb25/mzaf_13280434853705550187.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Stand the Pain",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/8c/51/8d8c51dd-fb54-c5e3-993a-a8ffc7ae4180/mzaf_846800446713634938.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Sexkeit",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/78/52/ec785239-a364-1ba9-87bd-2de28b8fc811/mzaf_10543980681678080352.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Love You to the End",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/72/77/54727740-668d-bcd1-7a16-31415d3a0597/mzaf_17219404639951410405.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "The Dream",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/d9/3c/88d93c20-01a3-b9a8-c6d7-5870812a5ce4/mzaf_3567749962155180296.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "Dein Ende",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/cf/02/55cf02f7-bb0d-d13b-d7c6-54f53696e0e5/mzaf_6699907567038404206.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album",
+                "sampleFallback": "./audio/and-one-bodypop.wav",
+                "sampleTrack": "Mein Anfang"
+            },
+            {
+                "title": "Tanzomat",
+                "image": "./img/coverart/and-one-tanzomat.jpg",
+                "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/95/e0/5695e0c2-15c9-4a00-9009-01b34c0a356c/mzaf_5575783334622369593.plus.aac.p.m4a",
+                "sampleFallback": "./audio/and-one-tanzomat.wav",
+                "sampleTrack": "Save the Hate",
+                "tracks": [
+                    {
+                        "title": "Save the Hate",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/95/e0/5695e0c2-15c9-4a00-9009-01b34c0a356c/mzaf_5575783334622369593.plus.aac.p.m4a",
+                        "trackNumber": 1
+                    },
+                    {
+                        "title": "Shining Star",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/4e/1e/7e4e1ef9-10df-28de-3c84-9d7c04483f12/mzaf_10861527462357348254.plus.aac.p.m4a",
+                        "trackNumber": 2
+                    },
+                    {
+                        "title": "Only Your Dreams",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/1a/9f/1c1a9f68-7b01-659a-caef-42101e8aa64d/mzaf_2258679709511170208.plus.aac.p.m4a",
+                        "trackNumber": 3
+                    },
+                    {
+                        "title": "Dancing In the Factory",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/99/66/2f996609-4695-323d-bc97-36c0e0d7e390/mzaf_7332884264312672060.plus.aac.p.m4a",
+                        "trackNumber": 4
+                    },
+                    {
+                        "title": "Angel Eyes",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/5a/f2/b55af2d5-2ee3-92c2-41e2-7044a255c546/mzaf_7078346759542995048.plus.aac.p.m4a",
+                        "trackNumber": 5
+                    },
+                    {
+                        "title": "Seven",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/43/e7/bd43e7b3-2f40-487b-1411-5719aba46bed/mzaf_11111515634257168234.plus.aac.p.m4a",
+                        "trackNumber": 6
+                    },
+                    {
+                        "title": "The Aim Is In Your Head",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/47/d1/fd47d1aa-ce9b-3d48-e92f-4b7b8194ad4a/mzaf_1869942180539779976.plus.aac.p.m4a",
+                        "trackNumber": 7
+                    },
+                    {
+                        "title": "Electrocution",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/56/69/11566934-0460-2795-2f7e-09f9a60e2508/mzaf_3809721096078837121.plus.aac.p.m4a",
+                        "trackNumber": 8
+                    },
+                    {
+                        "title": "Sex Drive",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/b6/84/a8b684f5-078b-d958-7e1c-a6791b6ba3a5/mzaf_9557784251780100889.plus.aac.p.m4a",
+                        "trackNumber": 9
+                    },
+                    {
+                        "title": "Playing Dead",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/2e/b4/a32eb47e-1ab2-4772-029a-2096009e9548/mzaf_4548463586171924581.plus.aac.p.m4a",
+                        "trackNumber": 10
+                    },
+                    {
+                        "title": "No Song for You",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/93/d4/3c93d4ee-b406-3f10-bdaf-45d917049e32/mzaf_1213270867636882808.plus.aac.p.m4a",
+                        "trackNumber": 11
+                    },
+                    {
+                        "title": "And I Love",
+                        "sample": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/04/e9/5f04e968-5a0a-f2dd-b839-de6e42b0e32f/mzaf_15935377248758311743.plus.aac.p.m4a",
+                        "trackNumber": 12
+                    }
+                ],
+                "type": "album"
+            }
+        ]
     }
 ]

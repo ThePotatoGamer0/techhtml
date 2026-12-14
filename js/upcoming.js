@@ -1,17 +1,71 @@
 let events = [];
 let currentIndex = 0;
 let quantity = 1;
+let sampleAudio = null;
+let activeSampleBtn = null;
+
+function stopSample() {
+    if (sampleAudio) {
+        sampleAudio.pause();
+        sampleAudio.currentTime = 0;
+    }
+
+    if (activeSampleBtn) {
+        activeSampleBtn.classList.remove('playing');
+        activeSampleBtn.setAttribute('aria-pressed', 'false');
+        activeSampleBtn.querySelector('.sample-label').textContent = 'Play sample';
+    }
+
+    activeSampleBtn = null;
+}
+
+function toggleSample(button) {
+    const source = button.dataset.sample;
+    if (!source) return;
+
+    if (activeSampleBtn === button && sampleAudio && !sampleAudio.paused) {
+        stopSample();
+        return;
+    }
+
+    if (!sampleAudio) {
+        sampleAudio = new Audio();
+        sampleAudio.addEventListener('ended', stopSample);
+        sampleAudio.addEventListener('error', () => {
+            if (!activeSampleBtn) return;
+
+            const fallback = activeSampleBtn.dataset.fallback;
+            if (fallback && sampleAudio.dataset.usingFallback !== 'true') {
+                sampleAudio.dataset.usingFallback = 'true';
+                sampleAudio.src = fallback;
+                sampleAudio.play().catch(() => {});
+            }
+        });
+    }
+
+    stopSample();
+
+    delete sampleAudio.dataset.usingFallback;
+    sampleAudio.src = source;
+    sampleAudio.play().catch(() => {});
+
+    activeSampleBtn = button;
+    button.classList.add('playing');
+    button.setAttribute('aria-pressed', 'true');
+    button.querySelector('.sample-label').textContent = 'Pause sample';
+}
 
 async function getEvents() {
     if (events.length > 0) return events;
     const db = await initDb();
-    events = db.events.slice(0, 5);
+    events = db.events;
     return events;
 }
 
 function setCurrentArtist(index) {
     currentIndex = index;
     quantity = 1;
+    stopSample();
 
     const url = new URL(window.location.href);
     url.searchParams.set('artist', events[index].artist);
@@ -51,9 +105,11 @@ function renderCards() {
     const event = events[currentIndex];
     if (!container || !event) return;
 
-    const albums = event.albums || [{ title: event.album, image: event.image }];
+    const albums = Array.isArray(event.albums) && event.albums.length
+        ? event.albums
+        : [{ title: event.album, image: event.image }];
 
-    container.innerHTML = albums.map(album => `
+    container.innerHTML = albums.map((album, albumIndex) => `
         <article class="event-card">
             <div class="event-card-img">
                 ${album.image
@@ -64,10 +120,105 @@ function renderCards() {
                 <p class="event-card-date">${event.date} \u00B7 OpenArena</p>
                 <h3>${album.title}</h3>
                 <p class="event-card-album">${event.artist}</p>
-                <button type="button" class="btn btn-sm view-btn" data-index="${currentIndex}">View</button>
+                <div class="event-card-actions">
+                    <button type="button" class="btn btn-sm view-btn" data-album-index="${albumIndex}">View</button>
+                    ${album.sample
+                        ? `<button type="button" class="sample-btn" data-sample="${album.sample}"${album.sampleFallback ? ` data-fallback="${album.sampleFallback}"` : ''} aria-pressed="false" aria-label="Play ${album.title} sample">
+                            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+                            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+                            <span class="sample-label">Play sample</span>
+                        </button>`
+                        : ''}
+                </div>
             </div>
         </article>
     `).join('');
+}
+
+function openAlbumModal(albumIndex) {
+    const event = events[currentIndex];
+    if (!event) return;
+
+    const albums = Array.isArray(event.albums) && event.albums.length
+        ? event.albums
+        : [{ title: event.album, image: event.image }];
+    const album = albums[albumIndex];
+    if (!album) return;
+
+    stopSample();
+
+    const existing = document.getElementById('album-modal');
+    if (existing) existing.remove();
+
+    const tracks = Array.isArray(album.tracks) ? album.tracks : [];
+    const isSingle = album.type === 'single' || tracks.length <= 1;
+    const showTracks = !isSingle && tracks.length > 1;
+
+    const playIcons = `
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg>
+    `;
+
+    const artwork = album.image
+        ? `<img src="${album.image}" alt="${album.title} album artwork">`
+        : `<div class="album-placeholder"><span>${album.title}</span><small>Album art coming soon</small></div>`;
+
+    const singlePlay = isSingle && album.sample
+        ? `<button type="button" class="sample-btn album-modal-sample" data-sample="${album.sample}"${album.sampleFallback ? ` data-fallback="${album.sampleFallback}"` : ''} aria-pressed="false" aria-label="Play ${album.title} sample">
+            ${playIcons}
+            <span class="sample-label">Play sample</span>
+        </button>`
+        : '';
+
+    const trackList = showTracks
+        ? `<ol class="album-tracklist">
+            ${tracks.map((track, index) => `
+                <li class="album-track">
+                    <span class="track-number">${index + 1}</span>
+                    <span class="track-title">${track.title}</span>
+                    ${track.sample
+                        ? `<button type="button" class="sample-btn track-sample-btn" data-sample="${track.sample}" aria-pressed="false" aria-label="Play ${track.title} sample">
+                            ${playIcons}
+                            <span class="sample-label">Play sample</span>
+                        </button>`
+                        : '<span class="track-unavailable">No preview</span>'}
+                </li>
+            `).join('')}
+        </ol>`
+        : '';
+
+    const modal = document.createElement('dialog');
+    modal.id = 'album-modal';
+    modal.className = 'oa-modal album-modal';
+    modal.innerHTML = `
+        <div class="album-modal-inner">
+            <button type="button" class="album-modal-close" aria-label="Close album details">&times;</button>
+            <div class="album-modal-top">
+                <div class="album-modal-art">${artwork}</div>
+                <div class="album-modal-info">
+                    <p class="album-modal-kicker">${isSingle ? 'Single' : 'Album'} &#183; ${event.artist}</p>
+                    <h2>${album.title}</h2>
+                    <p class="album-modal-meta">${event.date} &#183; ${event.venue}</p>
+                    ${singlePlay}
+                    ${showTracks ? '<p class="album-modal-hint">Pick any track to hear a 30-second preview.</p>' : ''}
+                </div>
+            </div>
+            ${trackList}
+        </div>
+    `;
+
+    document.body.appendChild(modal);
+
+    modal.querySelector('.album-modal-close').addEventListener('click', () => modal.close());
+    modal.addEventListener('click', (e) => {
+        if (e.target === modal) modal.close();
+    });
+    modal.addEventListener('close', () => {
+        stopSample();
+        modal.remove();
+    }, { once: true });
+
+    modal.showModal();
 }
 
 function renderQuantity() {
@@ -119,13 +270,21 @@ document.addEventListener('click', (e) => {
         return;
     }
 
-    const trigger = e.target.closest('.event-btn, .view-btn');
+    const sampleBtn = e.target.closest('.sample-btn');
+    if (sampleBtn) {
+        toggleSample(sampleBtn);
+        return;
+    }
+
+    const viewBtn = e.target.closest('.view-btn');
+    if (viewBtn) {
+        openAlbumModal(Number(viewBtn.dataset.albumIndex));
+        return;
+    }
+
+    const trigger = e.target.closest('.event-btn');
     if (trigger) {
         setCurrentArtist(Number(trigger.dataset.index));
-
-        if (trigger.classList.contains('view-btn')) {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
     }
 });
 

@@ -1,5 +1,5 @@
 const DB_KEY = 'oa_arena_db';
-const DB_VERSION = 2;
+const DB_VERSION = 10;
 let cachedDb = null;
 
 const seedUsers = [
@@ -83,22 +83,36 @@ function nextId(rows, key) {
     return rows.reduce((max, row) => Math.max(max, row[key]), 0) + 1;
 }
 
+function isValidDatabase(db) {
+    return (
+        db &&
+        db.version === DB_VERSION &&
+        Array.isArray(db.users) &&
+        Array.isArray(db.orders) &&
+        Array.isArray(db.events) &&
+        db.events.length > 0 &&
+        db.events.every(event =>
+            event &&
+            typeof event.artist === 'string' &&
+            typeof event.price === 'number' &&
+            typeof event.image === 'string' &&
+            typeof event.date === 'string' &&
+            (Array.isArray(event.albums) || typeof event.album === 'string')
+        )
+    );
+}
+
 async function initDb() {
     if (cachedDb) return cachedDb;
 
     const stored = readDatabase();
-    if (
-        stored &&
-        stored.version === DB_VERSION &&
-        Array.isArray(stored.users) &&
-        Array.isArray(stored.orders) &&
-        Array.isArray(stored.events)
-    ) {
+    if (isValidDatabase(stored)) {
         cachedDb = stored;
         return cachedDb;
     }
 
     const response = await fetch('./data/products.json');
+    if (!response.ok) throw new Error('Unable to load event data.');
     const products = await response.json();
 
     const events = products.map((product, index) => ({

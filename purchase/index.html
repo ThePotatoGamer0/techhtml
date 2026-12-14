@@ -111,15 +111,15 @@
                         <form id="link-payment-form">
                             <div class="mock-field">
                                 <label for="link-email">Email</label>
-                                <input id="link-email" type="email" required>
+                                <input id="link-email" type="email" autocomplete="email" required>
                             </div>
 
                             <div class="mock-field">
                                 <label for="link-card">Card details</label>
                                 <div class="mock-card-row">
-                                    <input id="link-card" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242">
-                                    <input id="link-exp" type="text" placeholder="MM / YY">
-                                    <input id="link-cvc" type="text" inputmode="numeric" placeholder="CVC">
+                                    <input id="link-card" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242" autocomplete="cc-number">
+                                    <input id="link-exp" type="text" placeholder="MM / YY" autocomplete="cc-exp">
+                                    <input id="link-cvc" type="text" inputmode="numeric" placeholder="CVC" autocomplete="cc-csc">
                                 </div>
                             </div>
 
