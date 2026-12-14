@@ -10,10 +10,16 @@ document.addEventListener("submit", async (e) => {
     if (uname === "") {
         await alert("Username must be entered");
         return;
+    } else if (uname !== "admin") {
+        await alert("No User with that name can be found");
+        return;
     }
 
     if (pword === "") {
         await alert("Password must be entered");
+        return;
+    } else if (pword !== "password123") {
+        await alert("Password is incorrect");
         return;
     }
 
