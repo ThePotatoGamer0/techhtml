@@ -27,7 +27,4 @@ document.addEventListener("submit", async (e) => {
 });
 
 function init_login() {
-    console.log("Login script loaded");
 }
-
-init_login();

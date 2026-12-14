@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <base href="../">
+        <meta name="viewport" content="width=device-width">
+        <meta name="description" content="Checkout for OpenArena tickets.">
+        <meta name="author" content="James">
+        <title>Checkout - OpenArena</title>
+        <link rel="stylesheet" href="./css/style.css">
+        <script src="./js/db.js" defer></script>
+        <script src="./js/main.js" defer></script>
+    </head>
+    <body class="banner-page" data-page="purchase">
+        <header class="site-header">
+            <div class="header-inner">
+                <div class="brand">
+                    <a href="./">
+                        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke="var(--accent)" aria-hidden="true">
+                            <polygon points="16 2 29 9.5 29 22.5 16 30 3 22.5 3 9.5 16 2"></polygon>
+                            <polyline points="10 22 16 10 22 22"></polyline>
+                            <line x1="12.5" y1="18" x2="19.5" y2="18"></line>
+                        </svg>
+                        OpenArena
+                    </a>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="upcoming/">Upcoming</a></li>
+                        <li><a href="about/">About Us</a></li>
+                        <li><a href="contact/">Contact</a></li>
+                    </ul>
+                    <a href="login/" class="login-btn" aria-label="Login">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"></path>
+                            <path d="M10 17l5-5-5-5"></path>
+                            <path d="M15 12H3"></path>
+                        </svg>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="page-hero">
+                <h1>Checkout</h1>
+                <p>Enter your details and complete your booking.</p>
+            </section>
+
+            <section class="purchase-main">
+                <div class="container purchase-layout">
+                    <ol class="checkout-steps" aria-label="Checkout progress">
+                        <li class="checkout-step active" data-step="1">
+                            <span class="step-circle">1</span>
+                            <span class="step-label">Your details</span>
+                        </li>
+                        <li class="checkout-step" data-step="2">
+                            <span class="step-circle">2</span>
+                            <span class="step-label">Payment</span>
+                        </li>
+                        <li class="checkout-step" data-step="3">
+                            <span class="step-circle">3</span>
+                            <span class="step-label">Confirmation</span>
+                        </li>
+                    </ol>
+
+                    <form id="purchase-form" class="purchase-form">
+                        <h2>Your details</h2>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="first-name">First name</label>
+                                <input id="first-name" name="firstName" type="text" autocomplete="given-name" required>
+                            </div>
+                            <div class="field">
+                                <label for="last-name">Last name</label>
+                                <input id="last-name" name="lastName" type="text" autocomplete="family-name" required>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="phone">Phone number</label>
+                                <input id="phone" name="phoneNumber" type="tel" autocomplete="tel" required>
+                            </div>
+                            <div class="field">
+                                <label for="dob">Date of birth</label>
+                                <input id="dob" name="dateOfBirth" type="date" autocomplete="bday" required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn purchase-submit">Continue to Payment</button>
+                    </form>
+
+                    <div id="link-payment" class="link-embed" hidden>
+                        <div class="mock-checkout-header">
+                            <span class="link-badge">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                    <path d="M13.5 2L4 14h7l-1.5 8L20 10h-7l.5-8z"/>
+                                </svg>
+                                link
+                            </span>
+                            <span class="link-embed-total" id="link-embed-total"></span>
+                        </div>
+
+                        <form id="link-payment-form">
+                            <div class="mock-field">
+                                <label for="link-email">Email</label>
+                                <input id="link-email" type="email" required>
+                            </div>
+
+                            <div class="mock-field">
+                                <label for="link-card">Card details</label>
+                                <div class="mock-card-row">
+                                    <input id="link-card" type="text" inputmode="numeric" placeholder="4242 4242 4242 4242">
+                                    <input id="link-exp" type="text" placeholder="MM / YY">
+                                    <input id="link-cvc" type="text" inputmode="numeric" placeholder="CVC">
+                                </div>
+                            </div>
+
+                            <div class="link-embed-actions">
+                                <button type="button" id="link-back-btn" class="btn btn-quiet">Back</button>
+                                <button type="submit" id="link-pay-btn" class="link-pay-btn">Pay with Link</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <aside class="purchase-summary" id="purchase-summary" aria-live="polite"></aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <h2>OpenArena</h2>
+                        <p>The Future of Entertainment</p>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Explore</h3>
+                        <a href="upcoming/">Upcoming</a>
+                        <a href="about/">About Us</a>
+                        <a href="contact/">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Legal</h3>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Use</a>
+                        <a href="#">Cookie Settings</a>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Follow us</h3>
+                        <div class="socials">
+                            <a href="#" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                                    <circle cx="12" cy="12" r="4"></circle>
+                                    <circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"></circle>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="X">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18.9 2H22l-7.2 8.3L23.3 22h-6.7l-5.2-6.8L5.4 22H2.3l7.7-8.9L1.1 2h6.9l4.7 6.2L18.9 2Zm-1.2 18h1.7L7.4 3.9H5.6L17.7 20Z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M14 8h3V4.5h-3c-2.5 0-4 1.5-4 4V11H7v3.5h3V22h3.5v-7.5h3l.5-3.5h-3.5V8.7c0-.5.2-.7.7-.7Z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="YouTube">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+                                    <path d="M10 9l6 3-6 3V9z" fill="currentColor" stroke="none"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">&copy; 2026 OpenArena. All rights reserved.</div>
+            </div>
+        </footer>
+    </body>
+</html>

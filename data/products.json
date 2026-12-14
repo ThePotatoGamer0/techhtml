@@ -1,11 +1,113 @@
 [
-    { "name": "Deftones", "price": 39.99, "image": "./img/coverart/deftones-koi-no-yokan.jpg" },
-    { "name": "Two Door Cinema Club", "price": 39.99, "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg" },
-    { "name": "Beabadoobee", "price": 39.99, "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png" },
-    { "name": "The Marías", "price": 39.99, "image": "./img/coverart/the-marias-submarine.jpg" },
-    { "name": "Malcolm Todd", "price": 39.99, "image": "./img/coverart/malcolm-todd-do-that-again.jpg" },
-    { "name": "Arctic Monkeys", "price": 39.99, "image": "./img/coverart/arctic-monkeys-am.jpg" },
-    { "name": "ivri", "price": 39.99, "image": "./img/coverart/ivri-tower-of-memories.png" },
-    { "name": "Daftpunk", "price": 39.99, "image": "./img/coverart/daftpunk-random-access-memories.jpg" },
-    { "name": "And One", "price": 39.99, "image": "./img/coverart/and-one-ist.jpg" }
+    {
+        "name": "Deftones",
+        "price": 39.99,
+        "image": "./img/coverart/deftones-koi-no-yokan.jpg",
+        "banner": "./img/deftones.jpg",
+        "date": "12 MAR 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Koi No Yokan anniversary tour",
+        "album": "Koi No Yokan",
+        "albums": [
+            { "title": "Koi No Yokan", "image": "./img/coverart/deftones-koi-no-yokan.jpg" },
+            { "title": "White Pony", "image": "./img/coverart/deftones-white-pony.jpg" },
+            { "title": "Around the Fur", "image": "./img/coverart/deftones-around-the-fur.jpg" }
+        ]
+    },
+    {
+        "name": "Two Door Cinema Club",
+        "price": 39.99,
+        "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg",
+        "banner": "./img/two-door-cinema-club.jpg",
+        "date": "24 MAR 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Tourist History live in full",
+        "album": "Tourist History",
+        "albums": [
+            { "title": "Tourist History", "image": "./img/coverart/two-door-cinema-club-tourist-history.jpg" },
+            { "title": "Beacon", "image": "./img/coverart/two-door-cinema-club-beacon.jpg" },
+            { "title": "Gameshow", "image": "./img/coverart/two-door-cinema-club-gameshow.jpg" }
+        ]
+    },
+    {
+        "name": "Beabadoobee",
+        "price": 39.99,
+        "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png",
+        "banner": "./img/beabadoobee.jpg",
+        "date": "02 APR 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "This Is How Tomorrow Moves",
+        "album": "This Is How Tomorrow Moves",
+        "albums": [
+            { "title": "This Is How Tomorrow Moves", "image": "./img/coverart/beabadoobee-this-is-how-tommorow-moves.png" },
+            { "title": "Beatopia", "image": "./img/coverart/beabadoobee-beatopia.jpg" },
+            { "title": "Fake It Flowers", "image": "./img/coverart/beabadoobee-fake-it-flowers.jpg" }
+        ]
+    },
+    {
+        "name": "The Marías",
+        "price": 39.99,
+        "image": "./img/coverart/the-marias-submarine.jpg",
+        "banner": "./img/the-marias.jpg",
+        "date": "15 APR 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Submarine tour",
+        "album": "Submarine",
+        "albums": [
+            { "title": "Submarine", "image": "./img/coverart/the-marias-submarine.jpg" },
+            { "title": "Cinema", "image": "./img/coverart/the-marias-cinema.jpg" },
+            { "title": "Superclean Vol. I", "image": "./img/coverart/the-marias-superclean-vol-i.jpg" }
+        ]
+    },
+    {
+        "name": "Malcolm Todd",
+        "price": 39.99,
+        "image": "./img/coverart/malcolm-todd-do-that-again.jpg",
+        "banner": "./img/malcolm-todd.jpg",
+        "date": "01 MAY 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Do That Again tour",
+        "album": "Do That Again",
+        "albums": [
+            { "title": "Do That Again", "image": "./img/coverart/malcolm-todd-do-that-again.jpg" },
+            { "title": "Sweet Boy", "image": "./img/coverart/malcolm-todd-sweet-boy.jpg" },
+            { "title": "Malcolm Todd", "image": "./img/coverart/malcolm-todd-malcolm-todd.jpg" }
+        ]
+    },
+    {
+        "name": "Arctic Monkeys",
+        "price": 39.99,
+        "image": "./img/coverart/arctic-monkeys-am.jpg",
+        "date": "16 MAY 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "AM live at OpenArena",
+        "album": "AM"
+    },
+    {
+        "name": "ivri",
+        "price": 39.99,
+        "image": "./img/coverart/ivri-tower-of-memories.png",
+        "date": "29 MAY 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Tower of Memories",
+        "album": "Tower of Memories"
+    },
+    {
+        "name": "Daftpunk",
+        "price": 39.99,
+        "image": "./img/coverart/daftpunk-random-access-memories.jpg",
+        "date": "06 JUN 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "Random Access Memories",
+        "album": "Random Access Memories"
+    },
+    {
+        "name": "And One",
+        "price": 39.99,
+        "image": "./img/coverart/and-one-ist.jpg",
+        "date": "20 JUN 2026",
+        "venue": "OpenArena, Belfast",
+        "tagline": "IST anniversary show",
+        "album": "IST"
+    }
 ]

@@ -1,199 +1,155 @@
-const CART_KEY = 'oa_cart';
-let cachedProducts = [];
+let events = [];
+let currentIndex = 0;
+let quantity = 1;
 
-function getCart() {
-    try {
-        return JSON.parse(localStorage.getItem(CART_KEY)) || [];
-    } catch {
-        return [];
-    }
+async function getEvents() {
+    if (events.length > 0) return events;
+    const db = await initDb();
+    events = db.events.slice(0, 5);
+    return events;
 }
 
-function saveCart(cart) {
-    localStorage.setItem(CART_KEY, JSON.stringify(cart));
-    updateCartBar();
-    renderProductCards();
+function setCurrentArtist(index) {
+    currentIndex = index;
+    quantity = 1;
+
+    const url = new URL(window.location.href);
+    url.searchParams.set('artist', events[index].artist);
+    window.history.replaceState(null, '', url);
+
+    renderAll();
 }
 
-function updateCartBar() {
-    const countEl = document.getElementById('cart-count');
-    const placeOrderBtn = document.getElementById('place-order-btn');
-    if (!countEl || !placeOrderBtn) return;
+function renderSubnav() {
+    const list = document.getElementById('event-list');
+    if (!list) return;
 
-    const cart = getCart();
-    const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
-
-    countEl.textContent = totalItems === 1 ? '1 item in cart' : `${totalItems} items in cart`;
-    placeOrderBtn.disabled = totalItems === 0;
+    list.innerHTML = events.map((event, index) => `
+        <li>
+            <button type="button" class="event-btn${index === currentIndex ? ' active' : ''}" data-index="${index}">
+                ${event.artist}
+            </button>
+        </li>
+    `).join('');
 }
 
-function addToCart(event, artistName) {
-    event.preventDefault();
-    const form = event.target;
-    const qtyInput = form.querySelector('input[name="quantity"]');
-    const quantity = Math.max(1, parseInt(qtyInput.value, 10) || 1);
+function renderHero() {
+    const event = events[currentIndex];
+    if (!event) return;
 
-    const cart = getCart();
-    const existing = cart.find(item => item.artist.toLowerCase() === artistName.toLowerCase());
+    const bg = document.getElementById('event-hero-bg');
+    bg.style.backgroundImage = `url("${event.banner || event.image}")`;
+    bg.classList.toggle('is-fallback', !event.banner);
 
-    if (existing) {
-        existing.quantity = quantity;
-    } else {
-        cart.push({ artist: artistName, quantity });
-    }
-
-    saveCart(cart);
+    document.getElementById('event-title').textContent = event.artist;
+    document.getElementById('event-tagline').textContent = `\u201C${event.description}\u201D`;
+    document.getElementById('event-meta').textContent = `${event.date} \u00B7 ${event.venue}`;
 }
 
-function removeFromCart(artistName) {
-    const cart = getCart().filter(
-        item => item.artist.toLowerCase() !== artistName.toLowerCase()
-    );
-    saveCart(cart);
+function renderCards() {
+    const container = document.getElementById('event-cards');
+    const event = events[currentIndex];
+    if (!container || !event) return;
+
+    const albums = event.albums || [{ title: event.album, image: event.image }];
+
+    container.innerHTML = albums.map(album => `
+        <article class="event-card">
+            <div class="event-card-img">
+                ${album.image
+                    ? `<img src="${album.image}" alt="${album.title} album artwork">`
+                    : `<div class="album-placeholder"><span>${album.title}</span><small>Album art coming soon</small></div>`}
+            </div>
+            <div class="event-card-body">
+                <p class="event-card-date">${event.date} \u00B7 OpenArena</p>
+                <h3>${album.title}</h3>
+                <p class="event-card-album">${event.artist}</p>
+                <button type="button" class="btn btn-sm view-btn" data-index="${currentIndex}">View</button>
+            </div>
+        </article>
+    `).join('');
 }
 
-async function placeOrder() {
-    const cart = getCart();
-    if (cart.length === 0) {
-        await alert('Your cart is empty!');
+function renderQuantity() {
+    const value = document.getElementById('qty-value');
+    if (value) value.textContent = quantity;
+}
+
+function renderAll() {
+    renderSubnav();
+    renderHero();
+    renderCards();
+    renderQuantity();
+}
+
+async function bookSeats() {
+    const event = events[currentIndex];
+    if (!event) return;
+
+    if (quantity > event.ticketsLeft) {
+        await alert(`Only ${event.ticketsLeft} ticket${event.ticketsLeft === 1 ? '' : 's'} left for ${event.artist}.`);
         return;
     }
 
-    const products = await getProducts();
-    const grandTotal = cart.reduce((sum, item) => {
-        const product = products.find(p => p.name.toLowerCase() === item.artist.toLowerCase());
-        return sum + (product ? product.price * item.quantity : 0);
-    }, 0);
-
-    const paid = await openLinkCheckoutModal(grandTotal);
-    if (paid) {
-        window.location.href = 'cart.html';
-    }
-}
-
-function openLinkCheckoutModal(grandTotal) {
-    return new Promise((resolve) => {
-        let modal = document.getElementById('oa-link-modal');
-        if (modal) modal.remove();
-
-        modal = document.createElement('dialog');
-        modal.id = 'oa-link-modal';
-        modal.className = 'oa-modal oa-link-dialog';
-        modal.innerHTML = `
-            <div class="mock-checkout modal-checkout">
-                <div class="mock-checkout-header">
-                    <span class="link-badge">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M13.5 2L4 14h7l-1.5 8L20 10h-7l.5-8z"/>
-                        </svg>
-                        link
-                    </span>
-                    <button type="button" class="link-modal-close" aria-label="Close checkout">&times;</button>
-                </div>
-
-                <form id="modal-payment-form" novalidate>
-                    <div class="mock-field">
-                        <label for="modal-email">Email</label>
-                        <input id="modal-email" type="text" placeholder="student@example.ac.uk" value="demo@openarena.uk">
-                    </div>
-
-                    <div class="mock-field">
-                        <label for="modal-card">Card details</label>
-                        <div class="mock-card-row">
-                            <input id="modal-card" type="text" placeholder="4242 •••• •••• 4242" maxlength="19">
-                            <input id="modal-exp" type="text" placeholder="MM / YY" maxlength="7">
-                            <input id="modal-cvc" type="text" placeholder="CVC" maxlength="4">
-                        </div>
-                    </div>
-
-                    <button type="submit" id="modal-pay-btn" class="link-pay-btn">
-                        Pay &#163;${grandTotal.toFixed(2)} with Link
-                    </button>
-                </form>
-            </div>
-        `;
-        document.body.appendChild(modal);
-
-        let completed = false;
-        const form = modal.querySelector('#modal-payment-form');
-        const payBtn = modal.querySelector('#modal-pay-btn');
-        const closeBtn = modal.querySelector('.link-modal-close');
-
-        closeBtn.addEventListener('click', () => modal.close());
-        modal.addEventListener('click', (e) => {
-            if (e.target === modal) modal.close();
-        });
-
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            payBtn.disabled = true;
-            closeBtn.disabled = true;
-            payBtn.textContent = 'Processing payment...';
-
-            await new Promise(r => setTimeout(r, 900));
-
-            completed = true;
-            modal.close();
-        });
-
-        modal.addEventListener('close', () => {
-            modal.remove();
-            resolve(completed);
-        }, { once: true });
-
-        modal.showModal();
+    const params = new URLSearchParams({
+        event: event.eventID,
+        quantity
     });
+
+    window.location.href = `purchase/?${params}`;
 }
 
-async function getProducts() {
-    if (cachedProducts.length > 0) return cachedProducts;
-    const res = await fetch('./data/products.json');
-    cachedProducts = await res.json();
-    return cachedProducts;
-}
+document.addEventListener('click', (e) => {
+    if (!document.getElementById('event-hero')) return;
 
-function renderProductCards() {
-    const container = document.getElementById('products');
-    if (!container || cachedProducts.length === 0) return;
+    if (e.target.closest('#qty-minus')) {
+        quantity = Math.max(1, quantity - 1);
+        renderQuantity();
+        return;
+    }
 
-    const cart = getCart();
+    if (e.target.closest('#qty-plus')) {
+        quantity = Math.min(10, quantity + 1);
+        renderQuantity();
+        return;
+    }
 
-    container.innerHTML = cachedProducts.map(product => {
-        const safeName = product.name.replace(/'/g, "\\'");
-        const inCart = cart.find(item => item.artist.toLowerCase() === product.name.toLowerCase());
+    if (e.target.closest('#book-btn')) {
+        bookSeats();
+        return;
+    }
 
-        const actionHtml = inCart
-            ? `
-                <div class="in-cart-state">
-                    <span class="in-cart-qty">${inCart.quantity} in cart</span>
-                    <button type="button" class="remove-cart-btn" aria-label="Remove ${product.name}" onclick="removeFromCart('${safeName}')">&times;</button>
-                </div>
-            `
-            : `
-                <form onsubmit="addToCart(event, '${safeName}')">
-                    <input type="number" name="quantity" value="1" min="1" max="10">
-                    <button type="submit" class="button_1">Add to Cart</button>
-                </form>
-            `;
+    const trigger = e.target.closest('.event-btn, .view-btn');
+    if (trigger) {
+        setCurrentArtist(Number(trigger.dataset.index));
 
-        return `
-            <div class="product">
-                <img src="${product.image}" alt="${product.name}">
-                <h2>${product.name}</h2>
-                <p>&#163;${product.price.toFixed(2)}</p>
-                ${actionHtml}
-            </div>
-        `;
-    }).join('');
-}
+        if (trigger.classList.contains('view-btn')) {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    }
+});
 
 async function init_upcoming() {
-    const container = document.getElementById('products');
+    const container = document.getElementById('event-cards');
     if (!container) return;
 
-    await getProducts();
-    renderProductCards();
-    updateCartBar();
+    try {
+        await getEvents();
+
+        const params = new URLSearchParams(window.location.search);
+        const artist = (params.get('artist') || '').trim().toLowerCase();
+        const savedIndex = artist
+            ? events.findIndex(event => event.artist.toLowerCase() === artist)
+            : -1;
+
+        if (savedIndex >= 0) {
+            setCurrentArtist(savedIndex);
+        } else {
+            renderAll();
+        }
+    } catch {
+        container.innerHTML = '<p>Unable to load events right now. Please try again.</p>';
+    }
 }
 
 init_upcoming();
