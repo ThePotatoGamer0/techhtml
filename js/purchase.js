@@ -53,6 +53,8 @@ async function init_purchase() {
     const linkTotal = document.getElementById('link-embed-total');
     if (!form || !summary || !linkPanel || !linkForm) return;
 
+    purchaseDetails = null;
+
     let db;
     try {
         db = await initDb();
@@ -166,7 +168,14 @@ async function init_purchase() {
         }
 
         localStorage.setItem('oa_last_order', String(result.order.orderID));
-        window.location.href = 'cart/';
+
+        const target = new URL('cart/', document.baseURI).href;
+
+        if (typeof navigateTo === 'function') {
+            navigateTo(target);
+        } else {
+            window.location.href = target;
+        }
     });
 }
 

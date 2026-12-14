@@ -9,12 +9,22 @@ function init_formresponse() {
 
         if (seconds <= 0) {
             clearInterval(timer);
-            window.location.href = 'admin/';
+            const target = new URL('admin/', document.baseURI).href;
+
+            if (typeof navigateTo === 'function') {
+                navigateTo(target);
+            } else {
+                window.location.href = target;
+            }
             return;
         }
 
         countdown.textContent = seconds;
     }, 1000);
+
+    if (typeof registerPageCleanup === 'function') {
+        registerPageCleanup(() => clearInterval(timer));
+    }
 }
 
 init_formresponse();

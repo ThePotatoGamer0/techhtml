@@ -255,7 +255,13 @@ async function bookSeats() {
         quantity
     });
 
-    window.location.href = `purchase/?${params}`;
+    const target = new URL(`purchase/?${params}`, document.baseURI).href;
+
+    if (typeof navigateTo === 'function') {
+        navigateTo(target);
+    } else {
+        window.location.href = target;
+    }
 }
 
 document.addEventListener('change', (e) => {
@@ -306,8 +312,13 @@ async function init_upcoming() {
     const container = document.getElementById('event-cards');
     if (!container) return;
 
+    if (typeof registerPageCleanup === 'function') {
+        registerPageCleanup(stopSample);
+    }
+
     try {
         await getEvents();
+        if (!container.isConnected) return;
 
         const params = new URLSearchParams(window.location.search);
         const artist = (params.get('artist') || '').trim().toLowerCase();
@@ -318,6 +329,8 @@ async function init_upcoming() {
         if (savedIndex >= 0) {
             setCurrentArtist(savedIndex);
         } else {
+            currentIndex = 0;
+            quantity = 1;
             renderAll();
         }
     } catch {

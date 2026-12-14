@@ -9,6 +9,10 @@ function init_index() {
     let current = 0;
     let timer;
 
+    if (typeof registerPageCleanup === 'function') {
+        registerPageCleanup(() => clearInterval(timer));
+    }
+
     const show = (index) => {
         slides[current].classList.remove('active');
         dots[current].classList.remove('active');
