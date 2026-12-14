@@ -85,6 +85,14 @@ function renderSubnav() {
             </button>
         </li>
     `).join('');
+
+    const select = document.getElementById('artist-select');
+    if (select) {
+        select.innerHTML = events.map((event, index) => `
+            <option value="${index}">${event.artist}</option>
+        `).join('');
+        select.value = String(currentIndex);
+    }
 }
 
 function renderHero() {
@@ -249,6 +257,12 @@ async function bookSeats() {
 
     window.location.href = `purchase/?${params}`;
 }
+
+document.addEventListener('change', (e) => {
+    if (e.target.id === 'artist-select') {
+        setCurrentArtist(Number(e.target.value));
+    }
+});
 
 document.addEventListener('click', (e) => {
     if (!document.getElementById('event-hero')) return;

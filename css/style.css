@@ -311,17 +311,31 @@ nav li.active a {
 
 .socials {
     display: flex;
-    gap: 16px;
     align-items: center;
+    gap: 12px;
 }
 
 .socials a {
     display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background-color: var(--soft-2);
+    color: var(--text);
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.socials a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
 }
 
 .socials svg {
-    width: 21px;
-    height: 21px;
+    width: 19px;
+    height: 19px;
 }
 
 .footer-bottom {
@@ -861,6 +875,26 @@ nav li.active a {
     flex-wrap: wrap;
     align-items: center;
     gap: 6px;
+}
+
+.artist-select {
+    display: none;
+    width: 100%;
+    padding: 9px 38px 9px 16px;
+    border: 0;
+    border-radius: 999px;
+    background: var(--ctp-surface0) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cdd6f4' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center / 16px;
+    color: var(--text);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    appearance: none;
+    cursor: pointer;
+}
+
+.artist-select:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
 .event-btn {
@@ -1746,7 +1780,11 @@ nav li.active a {
     }
 
     .event-subnav ul {
-        flex-wrap: nowrap;
+        display: none;
+    }
+
+    .artist-select {
+        display: block;
     }
 
     .album-modal-top {
@@ -1835,7 +1873,18 @@ nav li.active a {
     }
 
     .footer-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .footer-grid > :first-child {
+        grid-column: 1 / -1;
+    }
+
+    .socials {
+        display: grid;
+        grid-template-columns: repeat(2, max-content);
+        gap: 8px;
     }
 
     .order-total {
@@ -1845,11 +1894,30 @@ nav li.active a {
 }
 
 @media (max-width: 520px) {
-    .footer-grid {
-        grid-template-columns: 1fr;
-    }
-
     .footer-inner {
         width: calc(100% - 48px);
+    }
+
+    .footer-grid {
+        column-gap: 12px;
+    }
+
+    .footer-col a,
+    .footer-col p {
+        font-size: 13px;
+    }
+
+    .socials {
+        gap: 8px;
+    }
+
+    .socials a {
+        width: 34px;
+        height: 34px;
+    }
+
+    .socials svg {
+        width: 18px;
+        height: 18px;
     }
 }
